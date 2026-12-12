@@ -1,22 +1,38 @@
 {
- "version": "23.11",
+ "version": "23.13",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_11.exe",
- "size": 25738240,
- "sha256": "552edcb35008da5f60a919f4f4c8506ccd2ec0b0a7130d0560762f6cd3d620e5",
+ "file": "StudyLibrary_Setup_v23_13.exe",
+ "size": 25740800,
+ "sha256": "3f090aaf9a9804b4a39557474958faf62efba54d2fd62bec9d536cb2155a2da7",
  "notes": {
   "el": [
-   "Διαλέγεις πού θα μπει το πλαίσιο όταν τραβάς καρτέλα: αριστερά, ανάμεσα ή δεξιά",
-   "Αλλάζεις θέση σε πλαίσιο σύροντάς το από την επικεφαλίδα του",
-   "Ο οδηγός τραβήγματος δεν μένει πια στην οθόνη"
+   "Το εικονίδιο των αρχείων λέγεται StudyWrite",
+   "Κάθε παράθυρο αρχείου γράφει επάνω StudyWrite και το όνομα του αρχείου του",
+   "Το × της ζωντανής ομιλίας που τελείωσε κλείνει και τη σελίδα της"
   ],
   "en": [
-   "Choose where the pane goes when you pull a tab: left, between or right",
-   "Move a pane to another place by dragging its heading",
-   "The pull guide no longer stays on the screen"
+   "The icon of the files is called StudyWrite",
+   "Every window of a file shows StudyWrite and the name of its file on top",
+   "The × of a live talk that has ended closes its page too"
   ]
  },
  "history": [
+  {
+   "version": "23.13",
+   "date": "2026-12-13",
+   "notes": {
+    "el": [
+     "Το εικονίδιο των αρχείων λέγεται StudyWrite",
+     "Κάθε παράθυρο αρχείου γράφει επάνω StudyWrite και το όνομα του αρχείου του",
+     "Το × της ζωντανής ομιλίας που τελείωσε κλείνει και τη σελίδα της"
+    ],
+    "en": [
+     "The icon of the files is called StudyWrite",
+     "Every window of a file shows StudyWrite and the name of its file on top",
+     "The × of a live talk that has ended closes its page too"
+    ]
+   }
+  },
   {
    "version": "23.11",
    "date": "2026-12-13",
