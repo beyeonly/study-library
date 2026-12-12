@@ -1,29 +1,142 @@
 {
- "version": "23.08",
+ "version": "23.10",
  "date": "2026-12-12",
- "file": "StudyLibrary_Setup_v23_08.exe",
- "size": 25725440,
- "sha256": "9e51c2a541e1abe364d1f614ad974132579e44c743b2b5a37aa0302afdb1a968",
+ "file": "StudyLibrary_Setup_v23_10.exe",
+ "size": 25735680,
+ "sha256": "0aa804464d0416e5a4994358bf014e2798ec12c208d55341757aafea0635da07",
  "notes": {
   "el": [
-   "Δίπλα δίπλα μέσα στο ίδιο παράθυρο: τράβα μια καρτέλα κάτω και ανοίγει αμέσως σε πλαίσιο (έως τρία μαζί)",
-   "Πλαίσιο ζωντανής ομιλίας ή αρχείου για διάβασμα, με το μελάνι του",
-   "Στενός κειμενογράφος: καθαρή διάταξη, η σελίδα μικραίνει ώστε να χωρά",
-   "Δεύτερο παράθυρο: δεξί κλικ στην καρτέλα",
-   "Το νέο αρχείο («＋») δημιουργείται αμέσως και δεν χάνεται, ούτε άδειο",
-   "Τράβηγμα καρτέλας: το δεύτερο παράθυρο ανοίγει σωστά το αρχείο· το πρώτο πηγαίνει στη ζωντανή ομιλία ή στη διπλανή καρτέλα",
-   "Τραβιέται και η καρτέλα της ζωντανής ομιλίας",
-   "Σημειώσεις και ζωντανή ομιλία μαζί: το «🎙 Ζωντανή» του StudyWrite ακούει σε δική του καρτέλα και το αρχείο μένει ανοιχτό"
+   "«Σχεδίαση» και «Κείμενο» συμπεριφέρονται ίδια: το δάχτυλο βάζει κείμενο εκεί που πατάς και στις δύο",
+   "Όταν τραβάς καρτέλα, φαίνεται πού θα ανοίξει και γλιστρά στη θέση της",
+   "Έως τρία δίπλα δίπλα· για άλλο, κλείνεις πρώτα ένα (κανένα δεν κλείνει μόνο του)",
+   "«Τέλος» στη ζωντανή ομιλία: ζητά όνομα (έτοιμο «Ηχογραφημένη ομιλία») και φάκελο",
+   "Μετονομασία πάνω στο αρχείο με αργό δεύτερο πάτημα· φαίνεται και η κατάληξη",
+   "Το σημείωμα νέας έκδοσης δείχνει μόνο τα νέα της",
+   "Γράψιμο και στο αρχείο που στέκεται δίπλα· το ζουμ με δύο δάχτυλα μένει"
   ],
   "en": [
-   "Side by side inside the same window: pull a tab down and it opens at once in a pane (up to three together)",
-   "A pane for the live talk or for a file to read, with its ink",
-   "Narrow editor: a clean layout, the sheet shrinks to fit",
-   "Second window: right click on the tab",
-   "A new file (\"＋\") is created at once and is never lost, even when empty",
-   "Pulling a tab: the second window opens the file properly; the first goes to the live talk or the next tab",
-   "The tab of the live talk can be pulled too",
-   "Notes and live talk together: \"🎙 Live\" in StudyWrite listens in a tab of its own and the file stays open"
+   "\"Draw\" and \"Text\" behave the same: a finger places text where you press in both",
+   "While you pull a tab you see where it will open, and it slides into place",
+   "Up to three side by side; for another, close one first (none closes by itself)",
+   "\"Stop\" on a live talk asks for a name (\"Recorded talk\" ready) and a folder",
+   "Rename on the file itself with a slow second press; the ending is shown",
+   "The new-version note shows only what is new",
+   "Write in the file that stands beside; two-finger zoom stays"
   ]
- }
+ },
+ "history": [
+  {
+   "version": "23.10",
+   "date": "2026-12-12",
+   "notes": {
+    "el": [
+     "«Σχεδίαση» και «Κείμενο» συμπεριφέρονται ίδια: το δάχτυλο βάζει κείμενο εκεί που πατάς και στις δύο",
+     "Όταν τραβάς καρτέλα, φαίνεται πού θα ανοίξει και γλιστρά στη θέση της",
+     "Έως τρία δίπλα δίπλα· για άλλο, κλείνεις πρώτα ένα (κανένα δεν κλείνει μόνο του)",
+     "«Τέλος» στη ζωντανή ομιλία: ζητά όνομα (έτοιμο «Ηχογραφημένη ομιλία») και φάκελο",
+     "Μετονομασία πάνω στο αρχείο με αργό δεύτερο πάτημα· φαίνεται και η κατάληξη",
+     "Το σημείωμα νέας έκδοσης δείχνει μόνο τα νέα της",
+     "Γράψιμο και στο αρχείο που στέκεται δίπλα· το ζουμ με δύο δάχτυλα μένει"
+    ],
+    "en": [
+     "\"Draw\" and \"Text\" behave the same: a finger places text where you press in both",
+     "While you pull a tab you see where it will open, and it slides into place",
+     "Up to three side by side; for another, close one first (none closes by itself)",
+     "\"Stop\" on a live talk asks for a name (\"Recorded talk\" ready) and a folder",
+     "Rename on the file itself with a slow second press; the ending is shown",
+     "The new-version note shows only what is new",
+     "Write in the file that stands beside; two-finger zoom stays"
+    ]
+   }
+  },
+  {
+   "version": "23.08",
+   "notes": {
+    "el": [
+     "Δίπλα δίπλα μέσα στο ίδιο παράθυρο: αρχείο, ζωντανή ομιλία, έως τρία μαζί",
+     "Ο κειμενογράφος προσαρμόζεται όταν στενεύει"
+    ],
+    "en": [
+     "Side by side inside the same window: file, live talk, up to three",
+     "The editor adapts when it gets narrow"
+    ]
+   }
+  },
+  {
+   "version": "23.07",
+   "notes": {
+    "el": [
+     "Ένα νέο αρχείο δεν χάνεται ποτέ, ούτε κενό",
+     "Διορθώσεις στο τράβηγμα καρτελών"
+    ],
+    "en": [
+     "A new file is never lost, even when empty",
+     "Fixes for pulling tabs"
+    ]
+   }
+  },
+  {
+   "version": "23.06",
+   "notes": {
+    "el": [
+     "Σημειώσεις και ζωντανή ομιλία μαζί, σε διαφορετικές καρτέλες"
+    ],
+    "en": [
+     "Notes and live talk together, in separate tabs"
+    ]
+   }
+  },
+  {
+   "version": "23.05",
+   "notes": {
+    "el": [
+     "Ο έλεγχος για νέα επίσημη έκδοση τη βλέπει αμέσως"
+    ],
+    "en": [
+     "The check for a new official version sees it at once"
+    ]
+   }
+  },
+  {
+   "version": "23.04",
+   "notes": {
+    "el": [
+     "«Νέες λειτουργίες» ανά έκδοση, από το γρανάζι"
+    ],
+    "en": [
+     "\"New functions\" by version, from the gear"
+    ]
+   }
+  },
+  {
+   "version": "23.03",
+   "notes": {
+    "el": [
+     "Ενημέρωση με ένα πάτημα",
+     "Ζωντανή ομιλία μέσα από το StudyWrite· αποθήκευση στον φάκελο που διαλέγεις"
+    ],
+    "en": [
+     "One-press update",
+     "Live talk from inside StudyWrite; saved in the folder you choose"
+    ]
+   }
+  },
+  {
+   "version": "23.02",
+   "notes": {
+    "el": [
+     "Καρτέλα σε δικό της παράθυρο",
+     "Ζωντανή ομιλία: Παύση, Τέλος, Νέα",
+     "StudyWrite: η πένα γράφει, το δάχτυλο βάζει κείμενο",
+     "Ζουμ με δύο δάχτυλα"
+    ],
+    "en": [
+     "A tab in its own window",
+     "Live talk: Pause, Stop, New",
+     "StudyWrite: the pen writes, the finger places text",
+     "Two-finger zoom"
+    ]
+   }
+  }
+ ]
 }
