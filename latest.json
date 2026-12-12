@@ -1,29 +1,29 @@
 {
- "version": "23.04",
+ "version": "23.05",
  "date": "2026-12-12",
- "file": "StudyLibrary_Setup_v23_04.exe",
- "size": 25713152,
- "sha256": "f70b46177bcbe798c9f9e8c7491490aa8deaf052efe3319ae51f57eb88774faa",
+ "file": "StudyLibrary_Setup_v23_05.exe",
+ "size": 25713664,
+ "sha256": "933648db99f31d5f66b12b799237546b85c60ceb16ea7737424d673a77767d12",
  "notes": {
   "el": [
+   "Ο έλεγχος για νέα επίσημη έκδοση είναι το πρώτο κουμπί στο γρανάζι",
+   "Η νέα επίσημη έκδοση φαίνεται αμέσως μόλις ανέβει",
    "Λίστα «Νέες λειτουργίες» ανά έκδοση (γρανάζι): διαλέγεις έκδοση ή μία λειτουργία",
    "Ενημέρωση με ένα πάτημα: «Λήψη και εγκατάσταση»",
    "Ζωντανή ομιλία και μέσα από το StudyWrite (κουμπί «🎙 Ζωντανή»)",
    "Η ζωντανή ομιλία αποθηκεύεται στον φάκελο που διαλέγεις",
    "Καρτέλα αρχείου σε δικό της παράθυρο, δίπλα στο πρώτο",
-   "Ζωντανή ομιλία: Παύση, Τέλος, Νέα",
-   "StudyWrite: η πένα γράφει πάντα, το δάχτυλο βάζει τον δείκτη",
-   "Ζουμ με δύο δάχτυλα και κύλιση στο πλάι"
+   "Ζωντανή ομιλία: Παύση, Τέλος, Νέα"
   ],
   "en": [
+   "The check for a new official version is the first button under the gear",
+   "A new official version shows as soon as it is put up",
    "List of \"New functions\" by version (gear): choose a version or one function",
    "Update with one press: \"Download and install\"",
    "Live talk from inside StudyWrite too (the \"🎙 Live\" button)",
    "The live talk is kept in the folder you choose",
    "A file tab in a window of its own, beside the first",
-   "Live talk: Pause, Stop, New",
-   "StudyWrite: the pen always writes, a finger places the cursor",
-   "Zoom with two fingers and sideways scrolling"
+   "Live talk: Pause, Stop, New"
   ]
  }
 }
