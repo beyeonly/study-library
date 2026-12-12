@@ -1,30 +1,38 @@
 {
- "version": "23.10",
- "date": "2026-12-12",
- "file": "StudyLibrary_Setup_v23_10.exe",
- "size": 25735680,
- "sha256": "0aa804464d0416e5a4994358bf014e2798ec12c208d55341757aafea0635da07",
+ "version": "23.11",
+ "date": "2026-12-13",
+ "file": "StudyLibrary_Setup_v23_11.exe",
+ "size": 25738240,
+ "sha256": "552edcb35008da5f60a919f4f4c8506ccd2ec0b0a7130d0560762f6cd3d620e5",
  "notes": {
   "el": [
-   "«Σχεδίαση» και «Κείμενο» συμπεριφέρονται ίδια: το δάχτυλο βάζει κείμενο εκεί που πατάς και στις δύο",
-   "Όταν τραβάς καρτέλα, φαίνεται πού θα ανοίξει και γλιστρά στη θέση της",
-   "Έως τρία δίπλα δίπλα· για άλλο, κλείνεις πρώτα ένα (κανένα δεν κλείνει μόνο του)",
-   "«Τέλος» στη ζωντανή ομιλία: ζητά όνομα (έτοιμο «Ηχογραφημένη ομιλία») και φάκελο",
-   "Μετονομασία πάνω στο αρχείο με αργό δεύτερο πάτημα· φαίνεται και η κατάληξη",
-   "Το σημείωμα νέας έκδοσης δείχνει μόνο τα νέα της",
-   "Γράψιμο και στο αρχείο που στέκεται δίπλα· το ζουμ με δύο δάχτυλα μένει"
+   "Διαλέγεις πού θα μπει το πλαίσιο όταν τραβάς καρτέλα: αριστερά, ανάμεσα ή δεξιά",
+   "Αλλάζεις θέση σε πλαίσιο σύροντάς το από την επικεφαλίδα του",
+   "Ο οδηγός τραβήγματος δεν μένει πια στην οθόνη"
   ],
   "en": [
-   "\"Draw\" and \"Text\" behave the same: a finger places text where you press in both",
-   "While you pull a tab you see where it will open, and it slides into place",
-   "Up to three side by side; for another, close one first (none closes by itself)",
-   "\"Stop\" on a live talk asks for a name (\"Recorded talk\" ready) and a folder",
-   "Rename on the file itself with a slow second press; the ending is shown",
-   "The new-version note shows only what is new",
-   "Write in the file that stands beside; two-finger zoom stays"
+   "Choose where the pane goes when you pull a tab: left, between or right",
+   "Move a pane to another place by dragging its heading",
+   "The pull guide no longer stays on the screen"
   ]
  },
  "history": [
+  {
+   "version": "23.11",
+   "date": "2026-12-13",
+   "notes": {
+    "el": [
+     "Διαλέγεις πού θα μπει το πλαίσιο όταν τραβάς καρτέλα: αριστερά, ανάμεσα ή δεξιά",
+     "Αλλάζεις θέση σε πλαίσιο σύροντάς το από την επικεφαλίδα του",
+     "Ο οδηγός τραβήγματος δεν μένει πια στην οθόνη"
+    ],
+    "en": [
+     "Choose where the pane goes when you pull a tab: left, between or right",
+     "Move a pane to another place by dragging its heading",
+     "The pull guide no longer stays on the screen"
+    ]
+   }
+  },
   {
    "version": "23.10",
    "date": "2026-12-12",
