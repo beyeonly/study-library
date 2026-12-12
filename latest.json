@@ -1,29 +1,29 @@
 {
- "version": "23.05",
+ "version": "23.06",
  "date": "2026-12-12",
- "file": "StudyLibrary_Setup_v23_05.exe",
- "size": 25713664,
- "sha256": "933648db99f31d5f66b12b799237546b85c60ceb16ea7737424d673a77767d12",
+ "file": "StudyLibrary_Setup_v23_06.exe",
+ "size": 25715200,
+ "sha256": "448e5631e868a8fa08348b3ffe6a3dbede19c031b2b725c7cb6639ad47f3ea05",
  "notes": {
   "el": [
+   "Σημειώσεις και ζωντανή ομιλία μαζί: το «🎙 Ζωντανή» του StudyWrite ακούει σε δική του καρτέλα και το αρχείο μένει ανοιχτό",
    "Ο έλεγχος για νέα επίσημη έκδοση είναι το πρώτο κουμπί στο γρανάζι",
    "Η νέα επίσημη έκδοση φαίνεται αμέσως μόλις ανέβει",
    "Λίστα «Νέες λειτουργίες» ανά έκδοση (γρανάζι): διαλέγεις έκδοση ή μία λειτουργία",
    "Ενημέρωση με ένα πάτημα: «Λήψη και εγκατάσταση»",
    "Ζωντανή ομιλία και μέσα από το StudyWrite (κουμπί «🎙 Ζωντανή»)",
    "Η ζωντανή ομιλία αποθηκεύεται στον φάκελο που διαλέγεις",
-   "Καρτέλα αρχείου σε δικό της παράθυρο, δίπλα στο πρώτο",
-   "Ζωντανή ομιλία: Παύση, Τέλος, Νέα"
+   "Καρτέλα αρχείου σε δικό της παράθυρο, δίπλα στο πρώτο"
   ],
   "en": [
+   "Notes and live talk together: \"🎙 Live\" in StudyWrite listens in a tab of its own and the file stays open",
    "The check for a new official version is the first button under the gear",
    "A new official version shows as soon as it is put up",
    "List of \"New functions\" by version (gear): choose a version or one function",
    "Update with one press: \"Download and install\"",
    "Live talk from inside StudyWrite too (the \"🎙 Live\" button)",
    "The live talk is kept in the folder you choose",
-   "A file tab in a window of its own, beside the first",
-   "Live talk: Pause, Stop, New"
+   "A file tab in a window of its own, beside the first"
   ]
  }
 }
