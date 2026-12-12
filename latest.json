@@ -1,0 +1,25 @@
+{
+ "version": "23.02",
+ "date": "2026-12-12",
+ "file": "StudyLibrary_Setup_v23_02.exe",
+ "size": 25705472,
+ "sha256": "b948f652181a70ec4d9e00732084adcc1712302f20abc9b6abb69e566b1e6596",
+ "notes": {
+  "el": [
+   "Καρτέλα αρχείου σε δικό της παράθυρο, δίπλα στο πρώτο",
+   "Ζωντανή ομιλία: Παύση, Τέλος, Νέα, με δική της καρτέλα",
+   "StudyWrite: η πένα γράφει πάντα, το δάχτυλο βάζει τον δείκτη",
+   "Ζουμ με δύο δάχτυλα και κύλιση στο πλάι",
+   "Παρουσίαση των νέων λειτουργιών (γρανάζι → «Νέες λειτουργίες»)",
+   "Έλεγχος για νέα επίσημη έκδοση σε κάθε άνοιγμα"
+  ],
+  "en": [
+   "A file tab in a window of its own, beside the first",
+   "Live talk: Pause, Stop, New, with a tab of its own",
+   "StudyWrite: the pen always writes, a finger places the cursor",
+   "Zoom with two fingers and sideways scrolling",
+   "A tour of the new functions (gear → \"New functions\")",
+   "A check for a new official version each time the app opens"
+  ]
+ }
+}
