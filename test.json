@@ -1,29 +1,29 @@
 {
- "version": "23.17",
+ "version": "23.18",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_17.exe",
- "size": 25799168,
- "sha256": "0965a9b14a0c9945d7469c328eeee5a93d259cbbfaf05189d1c45afc16c701f9",
+ "file": "StudyLibrary_Setup_v23_18.exe",
+ "size": 25803264,
+ "sha256": "f60c203a802ad4a3a6e7a4637c6ac37bfe202ad797e4df9e8b489d193e0e9cad",
  "notes": {
   "el": [
+   "Σημείωση παραγράφου χωρίς μαρκάρισμα: δεξί κλικ πάνω στην παράγραφο",
+   "Έντονα, υπογράμμιση, κόκκινα και μπλε γράμματα στο κείμενο της σημείωσης",
+   "Σύντομα ονόματα βιβλίων στις παραπομπές της Γραφής",
    "Η Γραφή στη μορφή της: παράγραφοι όπως στο JW Library, με παραπομπές και υποσημειώσεις μέσα στο κείμενο",
    "Στη Γραφή, δεξιά: παραπομπές, υποσημειώσεις και οι σημειώσεις σου μαζί, ανά εδάφιο",
    "Επισήμανση λέξεων και σημείωση από μαρκαρισμένες λέξεις και στη Γραφή",
    "Σημειώσεις: πάτημα πάνω τους πηγαίνει στο κείμενο· τρεις τελείες για επεξεργασία και διαγραφή",
-   "Οι υποσημειώσεις του άρθρου στην ίδια λίστα με τις σημειώσεις",
-   "Σκέτη σημείωση: μόνο διακεκομμένη υπογράμμιση στο χρώμα της",
-   "Αρχεία: μαζική επιλογή με σύρσιμο του ποντικιού",
-   "Το αρχείο δίπλα κυλά προς κάθε κατεύθυνση και μεγαλώνει· αντιγραφή κειμένου την ώρα της ζωντανής ομιλίας"
+   "Οι υποσημειώσεις του άρθρου στην ίδια λίστα με τις σημειώσεις"
   ],
   "en": [
+   "A note for a paragraph without marking: right click on the paragraph",
+   "Bold, underline, red and blue letters in the text of a note",
+   "Short book names in the references of the Bible",
    "The Bible in its own layout: paragraphs as in JW Library, with references and footnotes in the text",
    "In the Bible, on the right: references, footnotes and your notes together, verse by verse",
    "Highlighting words and notes from marked words in the Bible too",
    "Notes: pressing one goes to the text; three dots for edit and delete",
-   "The footnotes of an article in the same list as its notes",
-   "Note only: just the dashed underline in its colour",
-   "Files: select many by dragging the mouse",
-   "The file beside scrolls every way and zooms; copy text while a live talk goes on"
+   "The footnotes of an article in the same list as its notes"
   ]
  }
 }
