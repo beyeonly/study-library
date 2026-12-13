@@ -1,29 +1,29 @@
 {
- "version": "23.25",
+ "version": "23.26",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_25.exe",
- "size": 25859072,
- "sha256": "fa79c10f0bdabd3d8d61ea29d44cbe628b90b5c503e26b32b443b36cdbb0084d",
+ "file": "StudyLibrary_Setup_v23_26.exe",
+ "size": 25861632,
+ "sha256": "b661e9c8123ff5c772aa611ab220c9cecd761acf67ad877fcad215f49352ad7e",
  "notes": {
   "el": [
+   "Νέα έντυπα: τα εξώφυλλα που έλειπαν, κύλιση με τη ροδέλα, τρεις τελείες για διαγραφή στα κατεβασμένα",
    "Νέα έντυπα: διαλέγεις γλώσσες δεξιά από τον τίτλο· συννεφάκι για κατέβασμα, κυκλάκι για ανανέωση",
    "Νέα κατηγορία «Οδηγίες» στη Βιβλιοθήκη, με υποκατηγορίες (Συναθροίσεις, Διακονία, Ιατρικά…)",
    "Νέα έντυπα: το νεότερο αριστερά, ολόκληρα εξώφυλλα, περισσότερα εξώφυλλα από τον επίσημο κατάλογο",
    "Το κείμενο της ημέρας δεν φαίνεται κάτω από τη μπάρα",
    "Σωστές εικόνες στην ξενάγηση «Τι νέο»",
    "Νέα έντυπα σε κάθε γλώσσα των ρυθμίσεων, δίπλα-δίπλα με τον δικό τους τίτλο",
-   "Τα νέα έντυπα μπαίνουν και στις κατηγορίες της Βιβλιοθήκης",
-   "Νέα έντυπα: μπάρα στην αρχική σελίδα με τα 15 πιο πρόσφατα, έτοιμα για κατέβασμα"
+   "Τα νέα έντυπα μπαίνουν και στις κατηγορίες της Βιβλιοθήκης"
   ],
   "en": [
+   "New publications: the missing covers, scrolling with the mouse wheel, three dots to delete downloaded ones",
    "New publications: choose languages at the right of the heading; cloud to download, circle to update",
    "New Library category \"Guidelines\" with subcategories (Meetings, Ministry, Medical…)",
    "New publications: newest at the left, whole covers, more covers from the official catalogue",
    "The text of the day no longer shows under the bar",
    "Right pictures in the \"What is new\" tour",
    "New publications in every language of your settings, side by side with their own title",
-   "New publications also enter the categories of the Library",
-   "New publications: a bar on the home page with the 15 most recent, ready to download"
+   "New publications also enter the categories of the Library"
   ]
  }
 }
