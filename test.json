@@ -1,25 +1,29 @@
 {
- "version": "23.16",
+ "version": "23.17",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_16.exe",
- "size": 25761792,
- "sha256": "5b8207ded634f5c2143f81c97d8a9d8d7c9975fe3ea77f9e3ae260c9b33f1413",
+ "file": "StudyLibrary_Setup_v23_17.exe",
+ "size": 25799168,
+ "sha256": "0965a9b14a0c9945d7469c328eeee5a93d259cbbfaf05189d1c45afc16c701f9",
  "notes": {
   "el": [
-   "Σημειώσεις από μαρκαρισμένο κείμενο: δεξί κλικ στο μαρκάρισμα και «+» (ή «+ με χεράκι» για σημείωση και απάντηση)",
-   "Σκέτη σημείωση: μόνο διακεκομμένη υπογράμμιση στο χρώμα της, χωρίς φόντο",
-   "Οι σημειώσεις κάθε άρθρου όλες μαζί δεξιά, στο χρώμα του σημαδιού, με φράσεις-κλειδιά",
-   "Νέα σελίδα «Σημειώσεις» (διαμάντι): αναζήτηση, χρώματα, αρχείο, μετάβαση στο άρθρο",
-   "Το αρχείο που στέκεται δίπλα κυλά προς κάθε κατεύθυνση και μεγαλώνει με δύο δάχτυλα",
-   "Ζωντανή ομιλία: αντιγραφή του ήδη γραμμένου κειμένου την ώρα της ομιλίας"
+   "Η Γραφή στη μορφή της: παράγραφοι όπως στο JW Library, με παραπομπές και υποσημειώσεις μέσα στο κείμενο",
+   "Στη Γραφή, δεξιά: παραπομπές, υποσημειώσεις και οι σημειώσεις σου μαζί, ανά εδάφιο",
+   "Επισήμανση λέξεων και σημείωση από μαρκαρισμένες λέξεις και στη Γραφή",
+   "Σημειώσεις: πάτημα πάνω τους πηγαίνει στο κείμενο· τρεις τελείες για επεξεργασία και διαγραφή",
+   "Οι υποσημειώσεις του άρθρου στην ίδια λίστα με τις σημειώσεις",
+   "Σκέτη σημείωση: μόνο διακεκομμένη υπογράμμιση στο χρώμα της",
+   "Αρχεία: μαζική επιλογή με σύρσιμο του ποντικιού",
+   "Το αρχείο δίπλα κυλά προς κάθε κατεύθυνση και μεγαλώνει· αντιγραφή κειμένου την ώρα της ζωντανής ομιλίας"
   ],
   "en": [
-   "Notes from marked text: right click the highlight and \"+\" (or \"+ with the hand\" for note and answer)",
-   "Note only: just the dashed underline in its colour, no ground",
-   "The notes of each article all together on the right, in the colour of the mark, with key phrases",
-   "New \"Notes\" page (diamond): search, colours, archive, open in the article",
-   "The file that stands beside scrolls in every direction and zooms with two fingers",
-   "Live talk: copy the text already written while the talk goes on"
+   "The Bible in its own layout: paragraphs as in JW Library, with references and footnotes in the text",
+   "In the Bible, on the right: references, footnotes and your notes together, verse by verse",
+   "Highlighting words and notes from marked words in the Bible too",
+   "Notes: pressing one goes to the text; three dots for edit and delete",
+   "The footnotes of an article in the same list as its notes",
+   "Note only: just the dashed underline in its colour",
+   "Files: select many by dragging the mouse",
+   "The file beside scrolls every way and zooms; copy text while a live talk goes on"
   ]
  }
 }
