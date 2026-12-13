@@ -1,25 +1,27 @@
 {
- "version": "23.20",
+ "version": "23.21",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_20.exe",
- "size": 25815040,
- "sha256": "50abf87fb67083c3d9e666bd3bbccbb28703df463003ea4af55bd35ca1e71cdd",
+ "file": "StudyLibrary_Setup_v23_21.exe",
+ "size": 25838080,
+ "sha256": "36bf3b518ad3e99c25fc04ceb9e20fcd05db33515988d16c70dbe25ed13b86f1",
  "notes": {
   "el": [
+   "Νέα έντυπα: μπάρα στην αρχική σελίδα με τα 15 πιο πρόσφατα, έτοιμα για κατέβασμα",
+   "Οι υποσημειώσεις είναι μόνο μέσα στις σημειώσεις, όχι στο τέλος του κειμένου",
+   "Η Γραφή ανοίγει κατευθείαν στη σωστή μορφή",
+   "Φράσεις-κλειδιά σημείωσης με «×» και «+»",
    "Οδηγός Έρευνας κάτω από κάθε εδάφιο της Γραφής",
-   "Οι υποσημειώσεις (a, b, *) ανοίγουν μέσα στις σημειώσεις του άρθρου",
    "Οι σημειώσεις δεν κόβονται δεξιά και ακολουθούν το μέγεθος του κειμένου",
-   "Το διαμάντι δουλεύει σωστά με το αριστερό μενού",
-   "Σημείωση παραγράφου με δεξί κλικ, μορφοποίηση στο κείμενο της σημείωσης",
-   "Σύντομα ονόματα βιβλίων στις παραπομπές της Γραφής"
+   "Το διαμάντι δουλεύει σωστά με το αριστερό μενού"
   ],
   "en": [
+   "New publications: a bar on the home page with the 15 most recent, ready to download",
+   "Footnotes are only among the notes, not at the end of the text",
+   "The Bible opens straight in its proper layout",
+   "Key phrases of a note with × and +",
    "Research Guide under every verse of the Bible",
-   "Footnotes (a, b, *) open among the notes of the article",
    "Notes are no longer cut at the right and follow the size of the text",
-   "The diamond works properly with the left menu",
-   "A note for a paragraph by right click, formatting in the text of a note",
-   "Short book names in the references of the Bible"
+   "The diamond works properly with the left menu"
   ]
  }
 }
