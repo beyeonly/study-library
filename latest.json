@@ -1,32 +1,42 @@
 {
- "version": "23.27",
- "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_27.exe",
- "size": 25863680,
- "sha256": "ba189c383325ca66e955680bc2597adba2d98e2e9c31d1a111ba54842944651c",
+ "version": "23.28",
+ "date": "2026-12-14",
+ "file": "StudyLibrary_Setup_v23_28.exe",
+ "size": 25885696,
+ "sha256": "711483fa7fd754770e9d2175ea4ffe5f75b23bbdf528a8546a9224c3633b2984",
  "notes": {
   "el": [
-   "Σημειώσεις: νέο σύστημα με διαμάντι στο μενού, σημείωση με «+», σημείωση παραγράφου με δεξί κλικ, χρώματα, φράσεις-κλειδιά, μορφοποίηση",
-   "Η Γραφή στη μορφή του JW Library, με υποσημειώσεις, παραπομπές, δικές σου σημειώσεις και Οδηγό Έρευνας κάτω από κάθε εδάφιο",
-   "Νέα έντυπα στην αρχική σελίδα: τα 15 πιο πρόσφατα, σε όλες τις γλώσσες σου, έτοιμα για κατέβασμα",
-   "Βιβλιοθήκη: νέα κατηγορία «Οδηγίες» και τα νέα έντυπα του επίσημου καταλόγου",
-   "Οι υποσημειώσεις των εντύπων είναι μέσα στις σημειώσεις του άρθρου",
-   "Δύο–τρία αρχεία δίπλα-δίπλα με κύλιση και ζουμ· αντιγραφή κειμένου στη ζωντανή ομιλία",
-   "Ρυθμίσεις σε ομάδες· διακόπτης για δοκιμαστικές εκδόσεις",
-   "Αρχική σελίδα: η ημερομηνία μένει πάνω και τα νέα έντυπα κάτω"
+   "Η Γραφή ανοίγει αμέσως, κατευθείαν στη σωστή μορφή (και η Γένεση 1)",
+   "Ο Οδηγός Έρευνας δεν καθυστερεί πια το επόμενο κεφάλαιο",
+   "Τα τετραγωνάκια των κεφαλαίων δεν αλλάζουν μέγεθος· οι σελίδες δεν στήνονται δύο φορές",
+   "Τα «Νέα έντυπα» φαίνονται αμέσως στην αρχική σελίδα"
   ],
   "en": [
-   "Notes: a new system with a diamond in the menu, a note with \"+\", a paragraph note by right click, colours, key phrases, formatting",
-   "The Bible laid out as in JW Library, with footnotes, references, your own notes and the Research Guide under every verse",
-   "New publications on the home page: the 15 most recent, in all your languages, ready to download",
-   "Library: a new \"Guidelines\" category and the new publications of the official catalogue",
-   "Footnotes of publications are among the notes of the article",
-   "Two or three files side by side with scrolling and zoom; copying text in a live talk",
-   "Settings in groups; a switch for test versions",
-   "Home page: the date stays at the top and the new publications at the bottom"
+   "The Bible opens at once, straight in its proper layout (Genesis 1 too)",
+   "The Research Guide no longer delays the next chapter",
+   "Chapter squares keep their size; pages are no longer laid out twice",
+   "\"New publications\" appear at once on the home page"
   ]
  },
  "history": [
+  {
+   "version": "23.28",
+   "date": "2026-12-14",
+   "notes": {
+    "el": [
+     "Η Γραφή ανοίγει αμέσως, κατευθείαν στη σωστή μορφή (και η Γένεση 1)",
+     "Ο Οδηγός Έρευνας δεν καθυστερεί πια το επόμενο κεφάλαιο",
+     "Τα τετραγωνάκια των κεφαλαίων δεν αλλάζουν μέγεθος· οι σελίδες δεν στήνονται δύο φορές",
+     "Τα «Νέα έντυπα» φαίνονται αμέσως στην αρχική σελίδα"
+    ],
+    "en": [
+     "The Bible opens at once, straight in its proper layout (Genesis 1 too)",
+     "The Research Guide no longer delays the next chapter",
+     "Chapter squares keep their size; pages are no longer laid out twice",
+     "\"New publications\" appear at once on the home page"
+    ]
+   }
+  },
   {
    "version": "23.27",
    "date": "2026-12-13",
