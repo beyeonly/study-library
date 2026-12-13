@@ -1,29 +1,29 @@
 {
- "version": "23.18",
+ "version": "23.19",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_18.exe",
- "size": 25803264,
- "sha256": "f60c203a802ad4a3a6e7a4637c6ac37bfe202ad797e4df9e8b489d193e0e9cad",
+ "file": "StudyLibrary_Setup_v23_19.exe",
+ "size": 25803776,
+ "sha256": "795dbee63212870a18b52215450397498a53039b7188c324b45ae950d064b166",
  "notes": {
   "el": [
+   "Χωρίς την κατακόρυφη γραμμή αριστερά από την παράγραφο",
    "Σημείωση παραγράφου χωρίς μαρκάρισμα: δεξί κλικ πάνω στην παράγραφο",
    "Έντονα, υπογράμμιση, κόκκινα και μπλε γράμματα στο κείμενο της σημείωσης",
    "Σύντομα ονόματα βιβλίων στις παραπομπές της Γραφής",
    "Η Γραφή στη μορφή της: παράγραφοι όπως στο JW Library, με παραπομπές και υποσημειώσεις μέσα στο κείμενο",
    "Στη Γραφή, δεξιά: παραπομπές, υποσημειώσεις και οι σημειώσεις σου μαζί, ανά εδάφιο",
    "Επισήμανση λέξεων και σημείωση από μαρκαρισμένες λέξεις και στη Γραφή",
-   "Σημειώσεις: πάτημα πάνω τους πηγαίνει στο κείμενο· τρεις τελείες για επεξεργασία και διαγραφή",
-   "Οι υποσημειώσεις του άρθρου στην ίδια λίστα με τις σημειώσεις"
+   "Σημειώσεις: πάτημα πάνω τους πηγαίνει στο κείμενο· τρεις τελείες για επεξεργασία και διαγραφή"
   ],
   "en": [
+   "No vertical line at the left of the paragraph",
    "A note for a paragraph without marking: right click on the paragraph",
    "Bold, underline, red and blue letters in the text of a note",
    "Short book names in the references of the Bible",
    "The Bible in its own layout: paragraphs as in JW Library, with references and footnotes in the text",
    "In the Bible, on the right: references, footnotes and your notes together, verse by verse",
    "Highlighting words and notes from marked words in the Bible too",
-   "Notes: pressing one goes to the text; three dots for edit and delete",
-   "The footnotes of an article in the same list as its notes"
+   "Notes: pressing one goes to the text; three dots for edit and delete"
   ]
  }
 }
