@@ -1,17 +1,23 @@
 {
- "version": "23.14",
+ "version": "23.15",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_14.exe",
- "size": 25744896,
- "sha256": "d9f0d08c9f19c6a96274d99d1c7a8f50dc8b98198290f670ef2cc3d2b7db6045",
+ "file": "StudyLibrary_Setup_v23_15.exe",
+ "size": 25759744,
+ "sha256": "1f46bfa7db48183cf335ccae22364aeb618de226efcf0775108267bd91180593",
  "notes": {
   "el": [
-   "Οι Ρυθμίσεις μπήκαν σε ομάδες που ανοίγουν και κλείνουν",
-   "Διακόπτης για δοκιμαστικές εκδόσεις (κλειστός για όλους)"
+   "Σημειώσεις από μαρκαρισμένο κείμενο: δεξί κλικ στο μαρκάρισμα και «+» (ή «+ με χεράκι» για σημείωση και απάντηση)",
+   "Οι σημειώσεις κάθε άρθρου όλες μαζί δεξιά, στο χρώμα του σημαδιού, με φράσεις-κλειδιά",
+   "Νέα σελίδα «Σημειώσεις» (διαμάντι): αναζήτηση, χρώματα, αρχείο, μετάβαση στο άρθρο",
+   "Το αρχείο που στέκεται δίπλα κυλά προς κάθε κατεύθυνση και μεγαλώνει με δύο δάχτυλα",
+   "Ζωντανή ομιλία: αντιγραφή του ήδη γραμμένου κειμένου την ώρα της ομιλίας"
   ],
   "en": [
-   "Settings are now in groups that open and close",
-   "A switch for test versions (off for everybody)"
+   "Notes from marked text: right click the highlight and \"+\" (or \"+ with the hand\" for note and answer)",
+   "The notes of each article all together on the right, in the colour of the mark, with key phrases",
+   "New \"Notes\" page (diamond): search, colours, archive, open in the article",
+   "The file that stands beside scrolls in every direction and zooms with two fingers",
+   "Live talk: copy the text already written while the talk goes on"
   ]
  }
 }
