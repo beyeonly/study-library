@@ -1,29 +1,25 @@
 {
- "version": "23.19",
+ "version": "23.20",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_19.exe",
- "size": 25803776,
- "sha256": "795dbee63212870a18b52215450397498a53039b7188c324b45ae950d064b166",
+ "file": "StudyLibrary_Setup_v23_20.exe",
+ "size": 25815040,
+ "sha256": "50abf87fb67083c3d9e666bd3bbccbb28703df463003ea4af55bd35ca1e71cdd",
  "notes": {
   "el": [
-   "Χωρίς την κατακόρυφη γραμμή αριστερά από την παράγραφο",
-   "Σημείωση παραγράφου χωρίς μαρκάρισμα: δεξί κλικ πάνω στην παράγραφο",
-   "Έντονα, υπογράμμιση, κόκκινα και μπλε γράμματα στο κείμενο της σημείωσης",
-   "Σύντομα ονόματα βιβλίων στις παραπομπές της Γραφής",
-   "Η Γραφή στη μορφή της: παράγραφοι όπως στο JW Library, με παραπομπές και υποσημειώσεις μέσα στο κείμενο",
-   "Στη Γραφή, δεξιά: παραπομπές, υποσημειώσεις και οι σημειώσεις σου μαζί, ανά εδάφιο",
-   "Επισήμανση λέξεων και σημείωση από μαρκαρισμένες λέξεις και στη Γραφή",
-   "Σημειώσεις: πάτημα πάνω τους πηγαίνει στο κείμενο· τρεις τελείες για επεξεργασία και διαγραφή"
+   "Οδηγός Έρευνας κάτω από κάθε εδάφιο της Γραφής",
+   "Οι υποσημειώσεις (a, b, *) ανοίγουν μέσα στις σημειώσεις του άρθρου",
+   "Οι σημειώσεις δεν κόβονται δεξιά και ακολουθούν το μέγεθος του κειμένου",
+   "Το διαμάντι δουλεύει σωστά με το αριστερό μενού",
+   "Σημείωση παραγράφου με δεξί κλικ, μορφοποίηση στο κείμενο της σημείωσης",
+   "Σύντομα ονόματα βιβλίων στις παραπομπές της Γραφής"
   ],
   "en": [
-   "No vertical line at the left of the paragraph",
-   "A note for a paragraph without marking: right click on the paragraph",
-   "Bold, underline, red and blue letters in the text of a note",
-   "Short book names in the references of the Bible",
-   "The Bible in its own layout: paragraphs as in JW Library, with references and footnotes in the text",
-   "In the Bible, on the right: references, footnotes and your notes together, verse by verse",
-   "Highlighting words and notes from marked words in the Bible too",
-   "Notes: pressing one goes to the text; three dots for edit and delete"
+   "Research Guide under every verse of the Bible",
+   "Footnotes (a, b, *) open among the notes of the article",
+   "Notes are no longer cut at the right and follow the size of the text",
+   "The diamond works properly with the left menu",
+   "A note for a paragraph by right click, formatting in the text of a note",
+   "Short book names in the references of the Bible"
   ]
  }
 }
