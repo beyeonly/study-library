@@ -1,12 +1,13 @@
 {
- "version": "23.15",
+ "version": "23.16",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_15.exe",
- "size": 25759744,
- "sha256": "1f46bfa7db48183cf335ccae22364aeb618de226efcf0775108267bd91180593",
+ "file": "StudyLibrary_Setup_v23_16.exe",
+ "size": 25761792,
+ "sha256": "5b8207ded634f5c2143f81c97d8a9d8d7c9975fe3ea77f9e3ae260c9b33f1413",
  "notes": {
   "el": [
    "Σημειώσεις από μαρκαρισμένο κείμενο: δεξί κλικ στο μαρκάρισμα και «+» (ή «+ με χεράκι» για σημείωση και απάντηση)",
+   "Σκέτη σημείωση: μόνο διακεκομμένη υπογράμμιση στο χρώμα της, χωρίς φόντο",
    "Οι σημειώσεις κάθε άρθρου όλες μαζί δεξιά, στο χρώμα του σημαδιού, με φράσεις-κλειδιά",
    "Νέα σελίδα «Σημειώσεις» (διαμάντι): αναζήτηση, χρώματα, αρχείο, μετάβαση στο άρθρο",
    "Το αρχείο που στέκεται δίπλα κυλά προς κάθε κατεύθυνση και μεγαλώνει με δύο δάχτυλα",
@@ -14,6 +15,7 @@
   ],
   "en": [
    "Notes from marked text: right click the highlight and \"+\" (or \"+ with the hand\" for note and answer)",
+   "Note only: just the dashed underline in its colour, no ground",
    "The notes of each article all together on the right, in the colour of the mark, with key phrases",
    "New \"Notes\" page (diamond): search, colours, archive, open in the article",
    "The file that stands beside scrolls in every direction and zooms with two fingers",
