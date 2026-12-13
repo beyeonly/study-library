@@ -1,29 +1,29 @@
 {
- "version": "23.22",
+ "version": "23.23",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_22.exe",
- "size": 25840640,
- "sha256": "7eb2001e31b82e10e8a802f53ff20cf1208c2c916787c66016e1da60b59384e5",
+ "file": "StudyLibrary_Setup_v23_23.exe",
+ "size": 25850368,
+ "sha256": "e993b627b61d39fee21ebba77500c695719f97260dbf6f04f87ed677eadc7382",
  "notes": {
   "el": [
+   "Νέα έντυπα: το νεότερο αριστερά, ολόκληρα εξώφυλλα, περισσότερα εξώφυλλα από τον επίσημο κατάλογο",
+   "Το κείμενο της ημέρας δεν φαίνεται κάτω από τη μπάρα",
+   "Σωστές εικόνες στην ξενάγηση «Τι νέο»",
    "Νέα έντυπα σε κάθε γλώσσα των ρυθμίσεων, δίπλα-δίπλα με τον δικό τους τίτλο",
    "Τα νέα έντυπα μπαίνουν και στις κατηγορίες της Βιβλιοθήκης",
    "Νέα έντυπα: μπάρα στην αρχική σελίδα με τα 15 πιο πρόσφατα, έτοιμα για κατέβασμα",
    "Οι υποσημειώσεις είναι μόνο μέσα στις σημειώσεις, όχι στο τέλος του κειμένου",
-   "Η Γραφή ανοίγει κατευθείαν στη σωστή μορφή",
-   "Φράσεις-κλειδιά σημείωσης με «×» και «+»",
-   "Οδηγός Έρευνας κάτω από κάθε εδάφιο της Γραφής",
-   "Οι σημειώσεις δεν κόβονται δεξιά και ακολουθούν το μέγεθος του κειμένου"
+   "Η Γραφή ανοίγει κατευθείαν στη σωστή μορφή"
   ],
   "en": [
+   "New publications: newest at the left, whole covers, more covers from the official catalogue",
+   "The text of the day no longer shows under the bar",
+   "Right pictures in the \"What is new\" tour",
    "New publications in every language of your settings, side by side with their own title",
    "New publications also enter the categories of the Library",
    "New publications: a bar on the home page with the 15 most recent, ready to download",
    "Footnotes are only among the notes, not at the end of the text",
-   "The Bible opens straight in its proper layout",
-   "Key phrases of a note with × and +",
-   "Research Guide under every verse of the Bible",
-   "Notes are no longer cut at the right and follow the size of the text"
+   "The Bible opens straight in its proper layout"
   ]
  }
 }
