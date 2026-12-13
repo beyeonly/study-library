@@ -1,27 +1,29 @@
 {
- "version": "23.21",
+ "version": "23.22",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_21.exe",
- "size": 25838080,
- "sha256": "36bf3b518ad3e99c25fc04ceb9e20fcd05db33515988d16c70dbe25ed13b86f1",
+ "file": "StudyLibrary_Setup_v23_22.exe",
+ "size": 25840640,
+ "sha256": "7eb2001e31b82e10e8a802f53ff20cf1208c2c916787c66016e1da60b59384e5",
  "notes": {
   "el": [
+   "Νέα έντυπα σε κάθε γλώσσα των ρυθμίσεων, δίπλα-δίπλα με τον δικό τους τίτλο",
+   "Τα νέα έντυπα μπαίνουν και στις κατηγορίες της Βιβλιοθήκης",
    "Νέα έντυπα: μπάρα στην αρχική σελίδα με τα 15 πιο πρόσφατα, έτοιμα για κατέβασμα",
    "Οι υποσημειώσεις είναι μόνο μέσα στις σημειώσεις, όχι στο τέλος του κειμένου",
    "Η Γραφή ανοίγει κατευθείαν στη σωστή μορφή",
    "Φράσεις-κλειδιά σημείωσης με «×» και «+»",
    "Οδηγός Έρευνας κάτω από κάθε εδάφιο της Γραφής",
-   "Οι σημειώσεις δεν κόβονται δεξιά και ακολουθούν το μέγεθος του κειμένου",
-   "Το διαμάντι δουλεύει σωστά με το αριστερό μενού"
+   "Οι σημειώσεις δεν κόβονται δεξιά και ακολουθούν το μέγεθος του κειμένου"
   ],
   "en": [
+   "New publications in every language of your settings, side by side with their own title",
+   "New publications also enter the categories of the Library",
    "New publications: a bar on the home page with the 15 most recent, ready to download",
    "Footnotes are only among the notes, not at the end of the text",
    "The Bible opens straight in its proper layout",
    "Key phrases of a note with × and +",
    "Research Guide under every verse of the Bible",
-   "Notes are no longer cut at the right and follow the size of the text",
-   "The diamond works properly with the left menu"
+   "Notes are no longer cut at the right and follow the size of the text"
   ]
  }
 }
