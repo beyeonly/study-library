@@ -1,0 +1,17 @@
+{
+ "version": "23.14",
+ "date": "2026-12-13",
+ "file": "StudyLibrary_Setup_v23_14.exe",
+ "size": 25744896,
+ "sha256": "d9f0d08c9f19c6a96274d99d1c7a8f50dc8b98198290f670ef2cc3d2b7db6045",
+ "notes": {
+  "el": [
+   "Οι Ρυθμίσεις μπήκαν σε ομάδες που ανοίγουν και κλείνουν",
+   "Διακόπτης για δοκιμαστικές εκδόσεις (κλειστός για όλους)"
+  ],
+  "en": [
+   "Settings are now in groups that open and close",
+   "A switch for test versions (off for everybody)"
+  ]
+ }
+}
