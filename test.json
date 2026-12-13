@@ -1,29 +1,29 @@
 {
- "version": "23.23",
+ "version": "23.24",
  "date": "2026-12-13",
- "file": "StudyLibrary_Setup_v23_23.exe",
- "size": 25850368,
- "sha256": "e993b627b61d39fee21ebba77500c695719f97260dbf6f04f87ed677eadc7382",
+ "file": "StudyLibrary_Setup_v23_24.exe",
+ "size": 25857024,
+ "sha256": "46d31574b40094785eebc0d013cc503031e49034e99da1a466c6190ca10d2d7e",
  "notes": {
   "el": [
+   "Νέα κατηγορία «Οδηγίες» στη Βιβλιοθήκη, με υποκατηγορίες (Συναθροίσεις, Διακονία, Ιατρικά…)",
    "Νέα έντυπα: το νεότερο αριστερά, ολόκληρα εξώφυλλα, περισσότερα εξώφυλλα από τον επίσημο κατάλογο",
    "Το κείμενο της ημέρας δεν φαίνεται κάτω από τη μπάρα",
    "Σωστές εικόνες στην ξενάγηση «Τι νέο»",
    "Νέα έντυπα σε κάθε γλώσσα των ρυθμίσεων, δίπλα-δίπλα με τον δικό τους τίτλο",
    "Τα νέα έντυπα μπαίνουν και στις κατηγορίες της Βιβλιοθήκης",
    "Νέα έντυπα: μπάρα στην αρχική σελίδα με τα 15 πιο πρόσφατα, έτοιμα για κατέβασμα",
-   "Οι υποσημειώσεις είναι μόνο μέσα στις σημειώσεις, όχι στο τέλος του κειμένου",
-   "Η Γραφή ανοίγει κατευθείαν στη σωστή μορφή"
+   "Οι υποσημειώσεις είναι μόνο μέσα στις σημειώσεις, όχι στο τέλος του κειμένου"
   ],
   "en": [
+   "New Library category \"Guidelines\" with subcategories (Meetings, Ministry, Medical…)",
    "New publications: newest at the left, whole covers, more covers from the official catalogue",
    "The text of the day no longer shows under the bar",
    "Right pictures in the \"What is new\" tour",
    "New publications in every language of your settings, side by side with their own title",
    "New publications also enter the categories of the Library",
    "New publications: a bar on the home page with the 15 most recent, ready to download",
-   "Footnotes are only among the notes, not at the end of the text",
-   "The Bible opens straight in its proper layout"
+   "Footnotes are only among the notes, not at the end of the text"
   ]
  }
 }
