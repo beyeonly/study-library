@@ -1,18 +1,30 @@
 {
- "version": "23.32",
+ "version": "23.33",
  "date": "2026-12-14",
- "file": "StudyLibrary_Setup_v23_32.exe",
- "size": 25891840,
- "sha256": "6863c1fa5f21c5eb0e5ec911e924b44b62b98d53290a3e84806fd9dd1108af36",
+ "file": "StudyLibrary_Setup_v23_33.exe",
+ "size": 25893376,
+ "sha256": "3562eb0b455c9aa68af646643455fdee3d14fbf778bb7523c63fb79a4025a31e",
  "notes": {
   "el": [
-   "Σημειώσεις: το κουτί μεγαλώνει μαζί με το κείμενο όσο γράφεις"
+   "Μετάφραση σημείωσης: γραμμή του μεταγραμματισμού που ερχόταν σε αραβικά γράμματα δεν μπαλώνεται πια λέξη-λέξη (χανόταν το γράμμα της λίστας, τα φωνήεντα και λέξεις)· ξαναγίνεται ολόκληρη από την αραβική της γραμμή με τον κανονικό μηχανισμό."
   ],
   "en": [
-   "Notes: the box grows with the text while you write"
+   "Note translation: a transliteration line that came back in Arabic letters is no longer patched word by word (the list letter, vowels and words were lost); it is made again in full from its Arabic line with the normal mechanism."
   ]
  },
  "history": [
+  {
+   "version": "23.33",
+   "date": "2026-12-14",
+   "notes": {
+    "el": [
+     "Μετάφραση σημείωσης: γραμμή του μεταγραμματισμού που ερχόταν σε αραβικά γράμματα δεν μπαλώνεται πια λέξη-λέξη (χανόταν το γράμμα της λίστας, τα φωνήεντα και λέξεις)· ξαναγίνεται ολόκληρη από την αραβική της γραμμή με τον κανονικό μηχανισμό."
+    ],
+    "en": [
+     "Note translation: a transliteration line that came back in Arabic letters is no longer patched word by word (the list letter, vowels and words were lost); it is made again in full from its Arabic line with the normal mechanism."
+    ]
+   }
+  },
   {
    "version": "23.32",
    "date": "2026-12-14",
