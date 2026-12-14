@@ -1,15 +1,19 @@
 {
- "version": "23.29",
+ "version": "23.30",
  "date": "2026-12-14",
- "file": "StudyLibrary_Setup_v23_29.exe",
- "size": 25886208,
- "sha256": "633711f8ce90151f48717f50567aee9e8f748193cc016d10db4026a05b23457b",
+ "file": "StudyLibrary_Setup_v23_30.exe",
+ "size": 25890304,
+ "sha256": "eea9b511fde20d8cb994d64b3c163d8f21e8ef33f88ffe95ce860725bfb2d843",
  "notes": {
   "el": [
-   "Γραφή: η λίστα των υποσημειώσεων δεν εμφανίζεται πια μετά το τελευταίο εδάφιο (είναι μόνο στο δεξί πλαίσιο)"
+   "StudyWrite: ακρόαση ανά πρόταση (♪ και ▶) στην προβολή τριών γλωσσών",
+   "StudyWrite: κουτιά χωρίς αρίθμηση και πιο μαζεμένα",
+   "Γραφή: η λίστα των υποσημειώσεων δεν εμφανίζεται πια μετά το τελευταίο εδάφιο"
   ],
   "en": [
-   "Bible: the list of footnotes no longer appears after the last verse (it is only in the right panel)"
+   "StudyWrite: listening sentence by sentence (♪ and ▶) in the three-language view",
+   "StudyWrite: boxes without numbers and tighter",
+   "Bible: the list of footnotes no longer appears after the last verse"
   ]
  }
 }
