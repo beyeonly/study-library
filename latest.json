@@ -1,24 +1,30 @@
 {
- "version": "23.31",
+ "version": "23.32",
  "date": "2026-12-14",
- "file": "StudyLibrary_Setup_v23_31.exe",
- "size": 25891328,
- "sha256": "c2e178e0d619802719924f93aaaae4390aecfe480fecc405590256b63ab132b9",
+ "file": "StudyLibrary_Setup_v23_32.exe",
+ "size": 25891840,
+ "sha256": "6863c1fa5f21c5eb0e5ec911e924b44b62b98d53290a3e84806fd9dd1108af36",
  "notes": {
   "el": [
-   "StudyWrite: ακρόαση ανά πρόταση (♪ και ▶) στην προβολή τριών γλωσσών",
-   "StudyWrite: τα εδάφια που αναφέρει μια παράγραφος μπαίνουν από κάτω της με γαλάζιο φόντο",
-   "StudyWrite: κουτιά χωρίς αρίθμηση και πιο μαζεμένα",
-   "Γραφή: η λίστα των υποσημειώσεων δεν εμφανίζεται πια μετά το τελευταίο εδάφιο"
+   "Σημειώσεις: το κουτί μεγαλώνει μαζί με το κείμενο όσο γράφεις"
   ],
   "en": [
-   "StudyWrite: listening sentence by sentence (♪ and ▶) in the three-language view",
-   "StudyWrite: the verses a paragraph names appear under it on a light blue ground",
-   "StudyWrite: boxes without numbers and tighter",
-   "Bible: the list of footnotes no longer appears after the last verse"
+   "Notes: the box grows with the text while you write"
   ]
  },
  "history": [
+  {
+   "version": "23.32",
+   "date": "2026-12-14",
+   "notes": {
+    "el": [
+     "Σημειώσεις: το κουτί μεγαλώνει μαζί με το κείμενο όσο γράφεις"
+    ],
+    "en": [
+     "Notes: the box grows with the text while you write"
+    ]
+   }
+  },
   {
    "version": "23.31",
    "date": "2026-12-14",
