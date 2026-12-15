@@ -1,15 +1,15 @@
 {
- "version": "23.34",
- "date": "2026-12-14",
- "file": "StudyLibrary_Setup_v23_34.exe",
- "size": 25894400,
- "sha256": "73d55f3087ef2fd1eeed6ce46f48343e8fa303130ee3387e36017cf4231d4757",
+ "version": "23.35",
+ "date": "2026-12-15",
+ "file": "StudyLibrary_Setup_v23_35.exe",
+ "size": 25896960,
+ "sha256": "d973336fa5d974472bdd2d9f28da21a69f31115b9ed7109b9a89cd99a647b2bb",
  "notes": {
   "el": [
-   "Το «Πίσω» λειτουργεί ξανά στο άρθρο μελέτης της Σκοπιάς: γυρίζει εκεί απ' όπου άνοιξε (π.χ. Συναθροίσεις) αντί να ξανανοίγει το ίδιο άρθρο."
+   "Παραπομπή σε συγκεκριμένο σημείο (π.χ. «σημείο 4β από το lmd μάθημα 1») ανοίγει πάντα ακριβώς αυτό το σημείο· πριν μπορούσε να ανοίξει άλλο σημείο του ίδιου μαθήματος, και όχι το ίδιο κάθε φορά."
   ],
   "en": [
-   "Back works again in the Watchtower study article: it returns to where the article was opened from (e.g. Meetings) instead of opening the same article again."
+   "A reference to a specific point (e.g. \"lmd lesson 1 point 4b\") always opens exactly that point; before, another point of the same lesson could open, and not the same one each time."
   ]
  }
 }
