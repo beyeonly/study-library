@@ -1,15 +1,15 @@
 {
- "version": "23.35",
- "date": "2026-12-15",
- "file": "StudyLibrary_Setup_v23_35.exe",
+ "version": "23.36",
+ "date": "2026-12-19",
+ "file": "StudyLibrary_Setup_v23_36.exe",
  "size": 25896960,
- "sha256": "d973336fa5d974472bdd2d9f28da21a69f31115b9ed7109b9a89cd99a647b2bb",
+ "sha256": "8d0558e6b63d6282f01aa14b1e3ea118620d83ab2a604575ff8b0a4219d9bf63",
  "notes": {
   "el": [
-   "Παραπομπή σε συγκεκριμένο σημείο (π.χ. «σημείο 4β από το lmd μάθημα 1») ανοίγει πάντα ακριβώς αυτό το σημείο· πριν μπορούσε να ανοίξει άλλο σημείο του ίδιου μαθήματος, και όχι το ίδιο κάθε φορά."
+   "Άρθρο μελέτης της Σκοπιάς: εμφανίζονται ξανά οι ερωτήσεις ανασκόπησης στο τέλος (με κουτί απάντησης), ο τελικός ύμνος, το εδάφιο-θέμα, η «Εστίαση» και τα πλαίσια μέσα στο άρθρο. Η σελίδα κάθε εντύπου διαβάζεται πλέον ολόκληρη."
   ],
   "en": [
-   "A reference to a specific point (e.g. \"lmd lesson 1 point 4b\") always opens exactly that point; before, another point of the same lesson could open, and not the same one each time."
+   "Watchtower study article: the review questions at the end (with an answer box), the closing song, the theme scripture, the Focus lines and the boxes inside the article are shown again. Every publication page is now read whole."
   ]
  }
 }
