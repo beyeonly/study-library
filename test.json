@@ -1,15 +1,15 @@
 {
- "version": "23.36",
- "date": "2026-12-19",
- "file": "StudyLibrary_Setup_v23_36.exe",
+ "version": "23.37",
+ "date": "2026-12-20",
+ "file": "StudyLibrary_Setup_v23_37.exe",
  "size": 25896960,
- "sha256": "8d0558e6b63d6282f01aa14b1e3ea118620d83ab2a604575ff8b0a4219d9bf63",
+ "sha256": "aa90dec28df414a8774b9d9d15c9f0928cce3cd974c7b958b3cd4526d1f2c173",
  "notes": {
   "el": [
-   "Άρθρο μελέτης της Σκοπιάς: εμφανίζονται ξανά οι ερωτήσεις ανασκόπησης στο τέλος (με κουτί απάντησης), ο τελικός ύμνος, το εδάφιο-θέμα, η «Εστίαση» και τα πλαίσια μέσα στο άρθρο. Η σελίδα κάθε εντύπου διαβάζεται πλέον ολόκληρη."
+   "Το κείμενο δεν μαρκάρεται πια μόνο του: καθώς διαλέγεις φαίνεται ελαφρύ γαλάζιο και μόλις αφήσεις βγαίνει η μπάρα. Χρώμα = μαρκάρισμα (και στις άλλες γλώσσες), Αντιγραφή = μόνο αντιγραφή, πάτημα αλλού = δεν μένει τίποτα. Το κουμπί «Αυτόματο HL» αφαιρέθηκε."
   ],
   "en": [
-   "Watchtower study article: the review questions at the end (with an answer box), the closing song, the theme scripture, the Focus lines and the boxes inside the article are shown again. Every publication page is now read whole."
+   "Text is no longer marked by itself: while you select it shows light blue and when you let go the bar appears. A colour = a highlight (also in the other languages), Copy = copy only, a press elsewhere = nothing is kept. The \"Auto HL\" button was removed."
   ]
  }
 }
