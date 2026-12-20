@@ -1,17 +1,19 @@
 {
- "version": "23.43",
+ "version": "23.44",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_43.exe",
- "size": 25709568,
- "sha256": "cef7d700b7bbf781768e9af22f32164a092375aa45636b4fe40d2bce096f6c87",
+ "file": "StudyLibrary_Setup_v23_44.exe",
+ "size": 25714688,
+ "sha256": "0ecf9e1f4bc8ee1265382b467b6af61bed6b808413b916d3585da36e5f3df2d7",
  "notes": {
   "el": [
-   "Σημειώσεις: μέγεθος γραμμάτων με κλειδαριά. Κλειστή 🔒: η σημείωση έχει το μέγεθος του κειμένου της εφαρμογής και το ακολουθεί. Ανοιχτή 🔓: ορίζεις μέγεθος σε ό,τι διαλέγεις.",
-   "Ακρόαση της μετάφρασης σε κάθε έντυπο: 🔊 στη μπάρα επιλογής και νότα ♪ στο περιθώριο (από την 23.42)."
+   "Σημειώσεις: μπάρα για το επιλεγμένο κείμενο (Αντιγραφή, Αποκοπή, Επικόλληση, Επιλογή όλων, Μετάφραση). Η Μετάφραση ανοίγει το AI μέσα στη σημείωση· από κάθε απάντηση βάζεις στη σημείωση όλο το κείμενο ή το κομμάτι που διάλεξες.",
+   "Σημειώσεις: στο μέγεθος γραμμάτων γράφεις όποιον αριθμό θέλεις (8–90)· το πεδίο δείχνει το μέγεθος του επιλεγμένου.",
+   "Από τις 23.42–23.43: ακρόαση της μετάφρασης σε κάθε έντυπο (🔊 και ♪), μέγεθος γραμμάτων με κλειδαριά."
   ],
   "en": [
-   "Notes: letter size with a lock. Closed 🔒: the note has the size of the app's text and follows it. Open 🔓: you set a size for what you select.",
-   "Listening to the translation in every publication: 🔊 on the selection bar and a note ♪ in the margin (since 23.42)."
+   "Notes: a bar for the selected text (Copy, Cut, Paste, Select all, Translate). Translate opens the AI inside the note; from every answer you put into the note the whole text or the part you selected.",
+   "Notes: type any letter size you like (8–90); the field shows the size of what is selected.",
+   "From 23.42–23.43: listening to the translation in every publication (🔊 and ♪), letter size with a lock."
   ]
  }
 }
