@@ -1,15 +1,19 @@
 {
- "version": "23.37",
+ "version": "23.38",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_37.exe",
- "size": 25896960,
- "sha256": "aa90dec28df414a8774b9d9d15c9f0928cce3cd974c7b958b3cd4526d1f2c173",
+ "file": "StudyLibrary_Setup_v23_38.exe",
+ "size": 25691648,
+ "sha256": "dcf993273c919b5bbd0511684cfacb6759cf14770b79dcb57d88886d84bac309",
  "notes": {
   "el": [
-   "Το κείμενο δεν μαρκάρεται πια μόνο του: καθώς διαλέγεις φαίνεται ελαφρύ γαλάζιο και μόλις αφήσεις βγαίνει η μπάρα. Χρώμα = μαρκάρισμα (και στις άλλες γλώσσες), Αντιγραφή = μόνο αντιγραφή, πάτημα αλλού = δεν μένει τίποτα. Το κουμπί «Αυτόματο HL» αφαιρέθηκε."
+   "Το γαλάζιο που φαίνεται όσο διαλέγεις κείμενο έγινε αρκετά πιο ανοιχτό.",
+   "Το κείμενο μαρκάρεται μόνο όταν πατήσεις χρώμα στη μπάρα (από την 23.37).",
+   "Δοκιμή: η έκδοση αυτή εγκαθίσταται με το ξαναγραμμένο πρόγραμμα εγκατάστασης."
   ],
   "en": [
-   "Text is no longer marked by itself: while you select it shows light blue and when you let go the bar appears. A colour = a highlight (also in the other languages), Copy = copy only, a press elsewhere = nothing is kept. The \"Auto HL\" button was removed."
+   "The blue shown while you select text is now much lighter.",
+   "Text is marked only when you press a colour on the bar (since 23.37).",
+   "Trial: this version is installed by the rewritten installer program."
   ]
  }
 }
