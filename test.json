@@ -1,21 +1,17 @@
 {
- "version": "23.39",
+ "version": "23.40",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_39.exe",
- "size": 25692672,
- "sha256": "d221a92c3fdd0b24da5ff0b532398049f11dde47771859614a018172bd026857",
+ "file": "StudyLibrary_Setup_v23_40.exe",
+ "size": 25702400,
+ "sha256": "eab35ee315af650036f756afba6cd2132ac8dcf8682210c17444db59c14ca3db",
  "notes": {
   "el": [
-   "Το κείμενο δεν μαρκάρεται πια μόνο του: όσο διαλέγεις φαίνεται ανοιχτό γκρι και μόλις αφήσεις βγαίνει η μπάρα. Χρώμα = μαρκάρισμα (και στις άλλες γλώσσες), Αντιγραφή = μόνο αντιγραφή, πάτημα αλλού = δεν μένει τίποτα. Το κουμπί «Αυτόματο HL» αφαιρέθηκε.",
-   "Άρθρο μελέτης της Σκοπιάς: φαίνονται οι ερωτήσεις ανασκόπησης στο τέλος (με κουτί απάντησης), ο τελικός ύμνος, το εδάφιο-θέμα, η «Εστίαση» και τα πλαίσια. Η σελίδα κάθε εντύπου διαβάζεται ολόκληρη.",
-   "Ο σύνδεσμος προς σημείο άλλου εντύπου (π.χ. «σημείο 4β») ανοίγει σταθερά το σωστό σημείο.",
-   "Νέο πρόγραμμα εγκατάστασης (ίδια βήματα με πριν)."
+   "Εισαγωγή προγράμματος: διαβάζει το PDF του New World Scheduler σε όποια μορφή κι αν τυπωθεί («Weekly Schedule», «Midweek Meeting Schedule», «Public Talk Schedule» ως λίστα ή πίνακας). Το «Weekly Schedule» φέρνει μαζί και τις δύο συναθροίσεις.",
+   "Public Talk Schedule: ο αναγνώστης της Σκοπιάς διαβάζεται και χωρίς ετικέτα· εβδομάδα με ονόματα αλλά χωρίς ομιλία δεν γράφει πια πάνω στην προηγούμενη."
   ],
   "en": [
-   "Text is no longer marked by itself: while you select it shows light grey and when you let go the bar appears. A colour = a highlight (also in the other languages), Copy = copy only, a press elsewhere = nothing is kept. The \"Auto HL\" button was removed.",
-   "Watchtower study article: the review questions at the end (with an answer box), the closing song, the theme scripture, the Focus lines and the boxes are shown. Every publication page is read whole.",
-   "A link to a point of another publication (e.g. \"point 4b\") steadily opens the right point.",
-   "A new installer program (the same steps as before)."
+   "Schedule import: reads the PDF of New World Scheduler in whatever layout it is printed (\"Weekly Schedule\", \"Midweek Meeting Schedule\", \"Public Talk Schedule\" as a list or a table). A \"Weekly Schedule\" brings both meetings together.",
+   "Public Talk Schedule: the Watchtower reader is read even without its label; a week with names but no talk no longer overwrites the week before."
   ]
  }
 }
