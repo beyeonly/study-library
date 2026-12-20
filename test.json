@@ -1,17 +1,15 @@
 {
- "version": "23.40",
+ "version": "23.41",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_40.exe",
- "size": 25702400,
- "sha256": "eab35ee315af650036f756afba6cd2132ac8dcf8682210c17444db59c14ca3db",
+ "file": "StudyLibrary_Setup_v23_41.exe",
+ "size": 25703936,
+ "sha256": "91f96fefd56e3c49f6519b30a45e884dbe231714ccc979385f09f3a930ec5b59",
  "notes": {
   "el": [
-   "Εισαγωγή προγράμματος: διαβάζει το PDF του New World Scheduler σε όποια μορφή κι αν τυπωθεί («Weekly Schedule», «Midweek Meeting Schedule», «Public Talk Schedule» ως λίστα ή πίνακας). Το «Weekly Schedule» φέρνει μαζί και τις δύο συναθροίσεις.",
-   "Public Talk Schedule: ο αναγνώστης της Σκοπιάς διαβάζεται και χωρίς ετικέτα· εβδομάδα με ονόματα αλλά χωρίς ομιλία δεν γράφει πια πάνω στην προηγούμενη."
+   "Συναθροίσεις: οι κάρτες «Ζωή και Διακονία» και «Μελέτη Σκοπιάς» δείχνουν την τετράγωνη εικόνα της ίδιας της εβδομάδας, όπως στο JW Library."
   ],
   "en": [
-   "Schedule import: reads the PDF of New World Scheduler in whatever layout it is printed (\"Weekly Schedule\", \"Midweek Meeting Schedule\", \"Public Talk Schedule\" as a list or a table). A \"Weekly Schedule\" brings both meetings together.",
-   "Public Talk Schedule: the Watchtower reader is read even without its label; a week with names but no talk no longer overwrites the week before."
+   "Meetings: the \"Life and Ministry\" and \"Watchtower Study\" cards show the square picture of that very week, as in JW Library."
   ]
  }
 }
