@@ -1,20 +1,34 @@
 {
- "version": "23.46",
+ "version": "23.47",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_46.exe",
- "size": 25721344,
- "sha256": "32eadbdb7a538b7967e73d70a154af70d4b244c778870952e711136964f9ccc0",
+ "file": "StudyLibrary_Setup_v23_47.exe",
+ "size": 25723904,
+ "sha256": "47cbe6b1aae6e711e8b94a03acbd205f9be4934a506be8d8d00f885ab5ccd3bc",
  "notes": {
   "el": [
-   "Σημειώσεις: ένα εδάφιο που γράφεις (π.χ. «Ιωάν. 3:16») γίνεται γαλάζιο· πάτημα το ανοίγει, δεξί κλικ βάζει το κείμενό του κάτω από τη γραμμή (Ελληνικά, Μεταγραμματισμός, Αραβικά ή Όλα).",
-   "Οι λεζάντες κάτω από τις εικόνες των εντύπων φαίνονται και στις τρεις γραμμές και ακολουθούν τους ίδιους κανόνες (από την 23.45)."
+   "Σημειώσεις: λίστα με κουκκίδες και αριθμημένη λίστα 1, 2, 3· φόντο σε τέσσερα χρώματα (απαλό γκρι, λευκό, κίτρινο, ροζ) για ό,τι διαλέγεις.",
+   "Το κείμενο εδαφίου που φέρνεις με δεξί κλικ μπαίνει πάντα με απαλό γκρι φόντο."
   ],
   "en": [
-   "Notes: a verse you write (e.g. \"Ιωάν. 3:16\") turns light blue; a press opens it, a right click puts its text under the line (Greek, Transliteration, Arabic or All).",
-   "The captions under the pictures of publications are shown in all three lines and follow the same rules (since 23.45)."
+   "Notes: bulleted list and numbered list 1, 2, 3; a ground colour in four colours (soft grey, white, yellow, pink) for what you select.",
+   "The verse text you bring in with a right click always stands on a soft grey ground."
   ]
  },
  "history": [
+  {
+   "version": "23.47",
+   "date": "2026-12-20",
+   "notes": {
+    "el": [
+     "Σημειώσεις: λίστα με κουκκίδες και αριθμημένη λίστα 1, 2, 3· φόντο σε τέσσερα χρώματα (απαλό γκρι, λευκό, κίτρινο, ροζ) για ό,τι διαλέγεις.",
+     "Το κείμενο εδαφίου που φέρνεις με δεξί κλικ μπαίνει πάντα με απαλό γκρι φόντο."
+    ],
+    "en": [
+     "Notes: bulleted list and numbered list 1, 2, 3; a ground colour in four colours (soft grey, white, yellow, pink) for what you select.",
+     "The verse text you bring in with a right click always stands on a soft grey ground."
+    ]
+   }
+  },
   {
    "version": "23.46",
    "date": "2026-12-20",
