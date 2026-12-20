@@ -1,20 +1,38 @@
 {
- "version": "23.47",
+ "version": "23.48",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_47.exe",
- "size": 25723904,
- "sha256": "47cbe6b1aae6e711e8b94a03acbd205f9be4934a506be8d8d00f885ab5ccd3bc",
+ "file": "StudyLibrary_Setup_v23_48.exe",
+ "size": 25726976,
+ "sha256": "0382c4f621445182504bd4e4bba808d6451a3bf78f8c114225a87a9f465ed34e",
  "notes": {
   "el": [
-   "Σημειώσεις: λίστα με κουκκίδες και αριθμημένη λίστα 1, 2, 3· φόντο σε τέσσερα χρώματα (απαλό γκρι, λευκό, κίτρινο, ροζ) για ό,τι διαλέγεις.",
-   "Το κείμενο εδαφίου που φέρνεις με δεξί κλικ μπαίνει πάντα με απαλό γκρι φόντο."
+   "Διόρθωση: δεξί κλικ σε εδάφιο μέσα σε σημείωση έβγαζε «δεν βρέθηκε» όταν από κάτω υπήρχε ήδη κείμενο εδαφίου.",
+   "Σημειώσεις: αναίρεση ↶ και επανάληψη ↷ (και Ctrl+Z, Ctrl+Y) για κάθε αλλαγή.",
+   "Το κουμπί που καθαρίζει τη μορφή έγινε γόμα και πήγε τέρμα δεξιά στα εργαλεία."
   ],
   "en": [
-   "Notes: bulleted list and numbered list 1, 2, 3; a ground colour in four colours (soft grey, white, yellow, pink) for what you select.",
-   "The verse text you bring in with a right click always stands on a soft grey ground."
+   "Fix: a right click on a verse inside a note said \"not found\" when verse text already stood under it.",
+   "Notes: undo ↶ and redo ↷ (also Ctrl+Z, Ctrl+Y) for every change.",
+   "The button that clears the look is now an eraser at the far right of the tools."
   ]
  },
  "history": [
+  {
+   "version": "23.48",
+   "date": "2026-12-20",
+   "notes": {
+    "el": [
+     "Διόρθωση: δεξί κλικ σε εδάφιο μέσα σε σημείωση έβγαζε «δεν βρέθηκε» όταν από κάτω υπήρχε ήδη κείμενο εδαφίου.",
+     "Σημειώσεις: αναίρεση ↶ και επανάληψη ↷ (και Ctrl+Z, Ctrl+Y) για κάθε αλλαγή.",
+     "Το κουμπί που καθαρίζει τη μορφή έγινε γόμα και πήγε τέρμα δεξιά στα εργαλεία."
+    ],
+    "en": [
+     "Fix: a right click on a verse inside a note said \"not found\" when verse text already stood under it.",
+     "Notes: undo ↶ and redo ↷ (also Ctrl+Z, Ctrl+Y) for every change.",
+     "The button that clears the look is now an eraser at the far right of the tools."
+    ]
+   }
+  },
   {
    "version": "23.47",
    "date": "2026-12-20",
