@@ -1,15 +1,15 @@
 {
- "version": "23.41",
+ "version": "23.42",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_41.exe",
- "size": 25703936,
- "sha256": "91f96fefd56e3c49f6519b30a45e884dbe231714ccc979385f09f3a930ec5b59",
+ "file": "StudyLibrary_Setup_v23_42.exe",
+ "size": 25706496,
+ "sha256": "ba34af4357f5134ce21585cc09aaa354578441911c594874f89e6de0526e372b",
  "notes": {
   "el": [
-   "Συναθροίσεις: οι κάρτες «Ζωή και Διακονία» και «Μελέτη Σκοπιάς» δείχνουν την τετράγωνη εικόνα της ίδιας της εβδομάδας, όπως στο JW Library."
+   "Ακρόαση της μετάφρασης σε κάθε έντυπο (Φυλλάδιο, Σκοπιά, βιβλία): 🔊 στη μπάρα για ό,τι διάλεξες στη γραμμή της μετάφρασης ή του μεταγραμματισμού, και μικρή νότα ♪ στο περιθώριο δίπλα στη γραμμή (♪, πρόταση, ▶)."
   ],
   "en": [
-   "Meetings: the \"Life and Ministry\" and \"Watchtower Study\" cards show the square picture of that very week, as in JW Library."
+   "Listening to the translation in every publication (workbook, Watchtower, books): 🔊 on the bar for what you selected in the line of the translation or of the transliteration, and a small note ♪ in the margin beside the line (♪, sentence, ▶)."
   ]
  }
 }
