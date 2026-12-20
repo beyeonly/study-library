@@ -1,19 +1,17 @@
 {
- "version": "23.48",
+ "version": "23.49",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_48.exe",
- "size": 25726976,
- "sha256": "0382c4f621445182504bd4e4bba808d6451a3bf78f8c114225a87a9f465ed34e",
+ "file": "StudyLibrary_Setup_v23_49.exe",
+ "size": 25731584,
+ "sha256": "d57cc54941445984c790d3dad856c535ee361edb88060f17f9d4350f416691e7",
  "notes": {
   "el": [
-   "Διόρθωση: δεξί κλικ σε εδάφιο μέσα σε σημείωση έβγαζε «δεν βρέθηκε» όταν από κάτω υπήρχε ήδη κείμενο εδαφίου.",
-   "Σημειώσεις: αναίρεση ↶ και επανάληψη ↷ (και Ctrl+Z, Ctrl+Y) για κάθε αλλαγή.",
-   "Το κουμπί που καθαρίζει τη μορφή έγινε γόμα και πήγε τέρμα δεξιά στα εργαλεία."
+   "Σύνδεσμοι προς αποσπάσματα (π.χ. «rr σ. 66-68 ¶13-15»): ανοίγουν όλες οι παράγραφοι που ζητά ο σύνδεσμος, με λεζάντες και υποσημειώσεις.",
+   "Αν δεν βρεθούν όλες οι παράγραφοι στα αποθηκευμένα έντυπα, το πλαίσιο το γράφει καθαρά και προτείνει λήψη."
   ],
   "en": [
-   "Fix: a right click on a verse inside a note said \"not found\" when verse text already stood under it.",
-   "Notes: undo ↶ and redo ↷ (also Ctrl+Z, Ctrl+Y) for every change.",
-   "The button that clears the look is now an eraser at the far right of the tools."
+   "Links to passages (e.g. “rr pp. 66-68 ¶13-15”): all the paragraphs the link asks for open, with captions and footnotes.",
+   "If not all paragraphs are found in the downloaded publications, the panel says so plainly and offers the download."
   ]
  }
 }
