@@ -1,17 +1,15 @@
 {
- "version": "23.51",
+ "version": "23.52",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_51.exe",
- "size": 25734144,
- "sha256": "f4fcdb1d50d98b8191851b1b75e0d200492d2f67660d16119789d42ec4b68d58",
+ "file": "StudyLibrary_Setup_v23_52.exe",
+ "size": 25735168,
+ "sha256": "8fb2a68ef8ccfe486712e975f4875aa65f99b178264e7d99d3c5b3603747a270",
  "notes": {
   "el": [
-   "Σημειώσεις: η αλλαγή μεγέθους γραμμάτων δεν μετακινεί πια τη σημείωση, και τα βελάκια του μεγέθους πιάνουν σε κάθε πάτημα.",
-   "Σημειώσεις: το πλήκτρο Tab πάει το κείμενο λίγο δεξιά (Shift+Tab πίσω)· σε λίστα αλλάζει επίπεδο."
+   "Σημειώσεις: μαύρο και λευκό χρώμα γραμμάτων, δίπλα στο κόκκινο και το μπλε."
   ],
   "en": [
-   "Notes: changing the letter size no longer moves the note, and the size arrows work on every press.",
-   "Notes: the Tab key moves the text a little to the right (Shift+Tab back); in a list it changes the level."
+   "Notes: black and white letter colours, next to red and blue."
   ]
  }
 }
