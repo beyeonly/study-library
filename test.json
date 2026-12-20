@@ -1,17 +1,17 @@
 {
- "version": "23.50",
+ "version": "23.51",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_50.exe",
- "size": 25732608,
- "sha256": "66b59b21d5c3f81b06a80560f48b04395bff8400fe0fd71e25f02db7ce1e21de",
+ "file": "StudyLibrary_Setup_v23_51.exe",
+ "size": 25734144,
+ "sha256": "f4fcdb1d50d98b8191851b1b75e0d200492d2f67660d16119789d42ec4b68d58",
  "notes": {
   "el": [
-   "Σύνδεσμοι προς αποσπάσματα (π.χ. «rr σ. 66-68 ¶13-15»): ανοίγουν όλες οι παράγραφοι που ζητά ο σύνδεσμος, με λεζάντες και υποσημειώσεις· αν δεν βρεθούν όλες, το πλαίσιο το γράφει καθαρά.",
-   "Σημειώσεις: τα εργαλεία μένουν στην κορυφή όσο κυλάς το κείμενο."
+   "Σημειώσεις: η αλλαγή μεγέθους γραμμάτων δεν μετακινεί πια τη σημείωση, και τα βελάκια του μεγέθους πιάνουν σε κάθε πάτημα.",
+   "Σημειώσεις: το πλήκτρο Tab πάει το κείμενο λίγο δεξιά (Shift+Tab πίσω)· σε λίστα αλλάζει επίπεδο."
   ],
   "en": [
-   "Links to passages (e.g. “rr pp. 66-68 ¶13-15”): all the paragraphs the link asks for open, with captions and footnotes; if not all are found, the panel says so plainly.",
-   "Notes: the tools stay at the top while you scroll the text."
+   "Notes: changing the letter size no longer moves the note, and the size arrows work on every press.",
+   "Notes: the Tab key moves the text a little to the right (Shift+Tab back); in a list it changes the level."
   ]
  }
 }
