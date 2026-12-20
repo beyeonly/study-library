@@ -1,18 +1,42 @@
 {
- "version": "23.34",
- "date": "2026-12-14",
- "file": "StudyLibrary_Setup_v23_34.exe",
- "size": 25894400,
- "sha256": "73d55f3087ef2fd1eeed6ce46f48343e8fa303130ee3387e36017cf4231d4757",
+ "version": "23.39",
+ "date": "2026-12-20",
+ "file": "StudyLibrary_Setup_v23_39.exe",
+ "size": 25692672,
+ "sha256": "d221a92c3fdd0b24da5ff0b532398049f11dde47771859614a018172bd026857",
  "notes": {
   "el": [
-   "Το «Πίσω» λειτουργεί ξανά στο άρθρο μελέτης της Σκοπιάς: γυρίζει εκεί απ' όπου άνοιξε (π.χ. Συναθροίσεις) αντί να ξανανοίγει το ίδιο άρθρο."
+   "Το κείμενο δεν μαρκάρεται πια μόνο του: όσο διαλέγεις φαίνεται ανοιχτό γκρι και μόλις αφήσεις βγαίνει η μπάρα. Χρώμα = μαρκάρισμα (και στις άλλες γλώσσες), Αντιγραφή = μόνο αντιγραφή, πάτημα αλλού = δεν μένει τίποτα. Το κουμπί «Αυτόματο HL» αφαιρέθηκε.",
+   "Άρθρο μελέτης της Σκοπιάς: φαίνονται οι ερωτήσεις ανασκόπησης στο τέλος (με κουτί απάντησης), ο τελικός ύμνος, το εδάφιο-θέμα, η «Εστίαση» και τα πλαίσια. Η σελίδα κάθε εντύπου διαβάζεται ολόκληρη.",
+   "Ο σύνδεσμος προς σημείο άλλου εντύπου (π.χ. «σημείο 4β») ανοίγει σταθερά το σωστό σημείο.",
+   "Νέο πρόγραμμα εγκατάστασης (ίδια βήματα με πριν)."
   ],
   "en": [
-   "Back works again in the Watchtower study article: it returns to where the article was opened from (e.g. Meetings) instead of opening the same article again."
+   "Text is no longer marked by itself: while you select it shows light grey and when you let go the bar appears. A colour = a highlight (also in the other languages), Copy = copy only, a press elsewhere = nothing is kept. The \"Auto HL\" button was removed.",
+   "Watchtower study article: the review questions at the end (with an answer box), the closing song, the theme scripture, the Focus lines and the boxes are shown. Every publication page is read whole.",
+   "A link to a point of another publication (e.g. \"point 4b\") steadily opens the right point.",
+   "A new installer program (the same steps as before)."
   ]
  },
  "history": [
+  {
+   "version": "23.39",
+   "date": "2026-12-20",
+   "notes": {
+    "el": [
+     "Το κείμενο δεν μαρκάρεται πια μόνο του: όσο διαλέγεις φαίνεται ανοιχτό γκρι και μόλις αφήσεις βγαίνει η μπάρα. Χρώμα = μαρκάρισμα (και στις άλλες γλώσσες), Αντιγραφή = μόνο αντιγραφή, πάτημα αλλού = δεν μένει τίποτα. Το κουμπί «Αυτόματο HL» αφαιρέθηκε.",
+     "Άρθρο μελέτης της Σκοπιάς: φαίνονται οι ερωτήσεις ανασκόπησης στο τέλος (με κουτί απάντησης), ο τελικός ύμνος, το εδάφιο-θέμα, η «Εστίαση» και τα πλαίσια. Η σελίδα κάθε εντύπου διαβάζεται ολόκληρη.",
+     "Ο σύνδεσμος προς σημείο άλλου εντύπου (π.χ. «σημείο 4β») ανοίγει σταθερά το σωστό σημείο.",
+     "Νέο πρόγραμμα εγκατάστασης (ίδια βήματα με πριν)."
+    ],
+    "en": [
+     "Text is no longer marked by itself: while you select it shows light grey and when you let go the bar appears. A colour = a highlight (also in the other languages), Copy = copy only, a press elsewhere = nothing is kept. The \"Auto HL\" button was removed.",
+     "Watchtower study article: the review questions at the end (with an answer box), the closing song, the theme scripture, the Focus lines and the boxes are shown. Every publication page is read whole.",
+     "A link to a point of another publication (e.g. \"point 4b\") steadily opens the right point.",
+     "A new installer program (the same steps as before)."
+    ]
+   }
+  },
   {
    "version": "23.34",
    "date": "2026-12-14",
