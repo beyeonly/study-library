@@ -1,15 +1,17 @@
 {
- "version": "23.42",
+ "version": "23.43",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_42.exe",
- "size": 25706496,
- "sha256": "ba34af4357f5134ce21585cc09aaa354578441911c594874f89e6de0526e372b",
+ "file": "StudyLibrary_Setup_v23_43.exe",
+ "size": 25709568,
+ "sha256": "cef7d700b7bbf781768e9af22f32164a092375aa45636b4fe40d2bce096f6c87",
  "notes": {
   "el": [
-   "Ακρόαση της μετάφρασης σε κάθε έντυπο (Φυλλάδιο, Σκοπιά, βιβλία): 🔊 στη μπάρα για ό,τι διάλεξες στη γραμμή της μετάφρασης ή του μεταγραμματισμού, και μικρή νότα ♪ στο περιθώριο δίπλα στη γραμμή (♪, πρόταση, ▶)."
+   "Σημειώσεις: μέγεθος γραμμάτων με κλειδαριά. Κλειστή 🔒: η σημείωση έχει το μέγεθος του κειμένου της εφαρμογής και το ακολουθεί. Ανοιχτή 🔓: ορίζεις μέγεθος σε ό,τι διαλέγεις.",
+   "Ακρόαση της μετάφρασης σε κάθε έντυπο: 🔊 στη μπάρα επιλογής και νότα ♪ στο περιθώριο (από την 23.42)."
   ],
   "en": [
-   "Listening to the translation in every publication (workbook, Watchtower, books): 🔊 on the bar for what you selected in the line of the translation or of the transliteration, and a small note ♪ in the margin beside the line (♪, sentence, ▶)."
+   "Notes: letter size with a lock. Closed 🔒: the note has the size of the app's text and follows it. Open 🔓: you set a size for what you select.",
+   "Listening to the translation in every publication: 🔊 on the selection bar and a note ♪ in the margin (since 23.42)."
   ]
  }
 }
