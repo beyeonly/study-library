@@ -1,22 +1,34 @@
 {
- "version": "23.44",
+ "version": "23.46",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_44.exe",
- "size": 25714688,
- "sha256": "0ecf9e1f4bc8ee1265382b467b6af61bed6b808413b916d3585da36e5f3df2d7",
+ "file": "StudyLibrary_Setup_v23_46.exe",
+ "size": 25721344,
+ "sha256": "32eadbdb7a538b7967e73d70a154af70d4b244c778870952e711136964f9ccc0",
  "notes": {
   "el": [
-   "Σημειώσεις: μπάρα για το επιλεγμένο κείμενο (Αντιγραφή, Αποκοπή, Επικόλληση, Επιλογή όλων, Μετάφραση). Η Μετάφραση ανοίγει το AI μέσα στη σημείωση· από κάθε απάντηση βάζεις στη σημείωση όλο το κείμενο ή το κομμάτι που διάλεξες.",
-   "Σημειώσεις: στο μέγεθος γραμμάτων γράφεις όποιον αριθμό θέλεις (8–90)· το πεδίο δείχνει το μέγεθος του επιλεγμένου.",
-   "Από τις 23.42–23.43: ακρόαση της μετάφρασης σε κάθε έντυπο (🔊 και ♪), μέγεθος γραμμάτων με κλειδαριά."
+   "Σημειώσεις: ένα εδάφιο που γράφεις (π.χ. «Ιωάν. 3:16») γίνεται γαλάζιο· πάτημα το ανοίγει, δεξί κλικ βάζει το κείμενό του κάτω από τη γραμμή (Ελληνικά, Μεταγραμματισμός, Αραβικά ή Όλα).",
+   "Οι λεζάντες κάτω από τις εικόνες των εντύπων φαίνονται και στις τρεις γραμμές και ακολουθούν τους ίδιους κανόνες (από την 23.45)."
   ],
   "en": [
-   "Notes: a bar for the selected text (Copy, Cut, Paste, Select all, Translate). Translate opens the AI inside the note; from every answer you put into the note the whole text or the part you selected.",
-   "Notes: type any letter size you like (8–90); the field shows the size of what is selected.",
-   "From 23.42–23.43: listening to the translation in every publication (🔊 and ♪), letter size with a lock."
+   "Notes: a verse you write (e.g. \"Ιωάν. 3:16\") turns light blue; a press opens it, a right click puts its text under the line (Greek, Transliteration, Arabic or All).",
+   "The captions under the pictures of publications are shown in all three lines and follow the same rules (since 23.45)."
   ]
  },
  "history": [
+  {
+   "version": "23.46",
+   "date": "2026-12-20",
+   "notes": {
+    "el": [
+     "Σημειώσεις: ένα εδάφιο που γράφεις (π.χ. «Ιωάν. 3:16») γίνεται γαλάζιο· πάτημα το ανοίγει, δεξί κλικ βάζει το κείμενό του κάτω από τη γραμμή (Ελληνικά, Μεταγραμματισμός, Αραβικά ή Όλα).",
+     "Οι λεζάντες κάτω από τις εικόνες των εντύπων φαίνονται και στις τρεις γραμμές και ακολουθούν τους ίδιους κανόνες (από την 23.45)."
+    ],
+    "en": [
+     "Notes: a verse you write (e.g. \"Ιωάν. 3:16\") turns light blue; a press opens it, a right click puts its text under the line (Greek, Transliteration, Arabic or All).",
+     "The captions under the pictures of publications are shown in all three lines and follow the same rules (since 23.45)."
+    ]
+   }
+  },
   {
    "version": "23.44",
    "date": "2026-12-20",
