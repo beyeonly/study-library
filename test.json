@@ -1,19 +1,15 @@
 {
- "version": "23.44",
+ "version": "23.45",
  "date": "2026-12-20",
- "file": "StudyLibrary_Setup_v23_44.exe",
- "size": 25714688,
- "sha256": "0ecf9e1f4bc8ee1265382b467b6af61bed6b808413b916d3585da36e5f3df2d7",
+ "file": "StudyLibrary_Setup_v23_45.exe",
+ "size": 25717248,
+ "sha256": "2cc1146d635dda6f752fbf0c1ea4e7877c635e46e4159c961f613de4606464d3",
  "notes": {
   "el": [
-   "Σημειώσεις: μπάρα για το επιλεγμένο κείμενο (Αντιγραφή, Αποκοπή, Επικόλληση, Επιλογή όλων, Μετάφραση). Η Μετάφραση ανοίγει το AI μέσα στη σημείωση· από κάθε απάντηση βάζεις στη σημείωση όλο το κείμενο ή το κομμάτι που διάλεξες.",
-   "Σημειώσεις: στο μέγεθος γραμμάτων γράφεις όποιον αριθμό θέλεις (8–90)· το πεδίο δείχνει το μέγεθος του επιλεγμένου.",
-   "Από τις 23.42–23.43: ακρόαση της μετάφρασης σε κάθε έντυπο (🔊 και ♪), μέγεθος γραμμάτων με κλειδαριά."
+   "Οι λεζάντες κάτω από τις εικόνες των εντύπων φαίνονται και στις τρεις γραμμές (γλώσσα σου, μεταγραμματισμός, μετάφραση) και ακολουθούν τους ίδιους κανόνες: μαρκάρισμα, σημείωση, αντιγραφή, ακρόαση."
   ],
   "en": [
-   "Notes: a bar for the selected text (Copy, Cut, Paste, Select all, Translate). Translate opens the AI inside the note; from every answer you put into the note the whole text or the part you selected.",
-   "Notes: type any letter size you like (8–90); the field shows the size of what is selected.",
-   "From 23.42–23.43: listening to the translation in every publication (🔊 and ♪), letter size with a lock."
+   "The captions under the pictures of publications are shown in all three lines (your language, transliteration, translation) and follow the same rules: marking, notes, copying, listening."
   ]
  }
 }
