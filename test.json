@@ -1,15 +1,17 @@
 {
- "version": "23.54",
+ "version": "23.55",
  "date": "2026-12-22",
- "file": "StudyLibrary_Setup_v23_54.exe",
- "size": 25744384,
- "sha256": "bf485e6555af46ea2fd83f5b183c8db4f3f6dea1da0565eca9a44d1523937db8",
+ "file": "StudyLibrary_Setup_v23_55.exe",
+ "size": 25746944,
+ "sha256": "b921ef10b4b700c554a4b1271f7c711e05351e098e721345ba84e462940af95f",
  "notes": {
   "el": [
-   "Λήψη σημείωσης PDF/Word: γράμματα που έμεναν λευκά σε λευκό χαρτί βγαίνουν τώρα μαύρα· τα εδάφια βγαίνουν μπλε."
+   "Λήψη σημείωσης PDF/Word: τα μεγέθη γραμμάτων βγαίνουν όπως στην εφαρμογή, το φόντο είναι συνεχές.",
+   "Σημειώσεις: Tab στην αρχή γραμμής πάει όλη τη γραμμή δεξιά (εσοχή παραγράφου), και οι σειρές της μένουν στοιχισμένες."
   ],
   "en": [
-   "Note download PDF/Word: letters that stayed white on white paper now come out black; verse references come out blue."
+   "Note download PDF/Word: letter sizes come out as in the app, the ground colour is continuous.",
+   "Notes: Tab at the start of a line moves the whole line right (paragraph indent), its rows stay aligned."
   ]
  }
 }
