@@ -1,15 +1,15 @@
 {
- "version": "23.53",
+ "version": "23.54",
  "date": "2026-12-22",
- "file": "StudyLibrary_Setup_v23_53.exe",
- "size": 25742848,
- "sha256": "8df675d0571eeedb853610df33c91e92cc17577c937b0526d31df74492adba5b",
+ "file": "StudyLibrary_Setup_v23_54.exe",
+ "size": 25744384,
+ "sha256": "bf485e6555af46ea2fd83f5b183c8db4f3f6dea1da0565eca9a44d1523937db8",
  "notes": {
   "el": [
-   "Σημειώσεις: λήψη μιας σημείωσης ως PDF ή Word, όπως είναι (έντονα, χρώματα, φόντο, λίστες, εσοχές). Από το σύννεφο στα εργαλεία ή το ⋯ της σημείωσης."
+   "Λήψη σημείωσης PDF/Word: γράμματα που έμεναν λευκά σε λευκό χαρτί βγαίνουν τώρα μαύρα· τα εδάφια βγαίνουν μπλε."
   ],
   "en": [
-   "Notes: download a note as PDF or Word, as it is (bold, colours, ground, lists, indents). From the cloud in the tools or the ⋯ of the note."
+   "Note download PDF/Word: letters that stayed white on white paper now come out black; verse references come out blue."
   ]
  }
 }
