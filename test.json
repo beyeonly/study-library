@@ -1,17 +1,15 @@
 {
- "version": "23.55",
+ "version": "23.56",
  "date": "2026-12-22",
- "file": "StudyLibrary_Setup_v23_55.exe",
- "size": 25746944,
- "sha256": "b921ef10b4b700c554a4b1271f7c711e05351e098e721345ba84e462940af95f",
+ "file": "StudyLibrary_Setup_v23_56.exe",
+ "size": 25748480,
+ "sha256": "a8486dffe85e79cfaedfdacb0ae92d445deeb1d647346993b0bb43f25b23dbb4",
  "notes": {
   "el": [
-   "Λήψη σημείωσης PDF/Word: τα μεγέθη γραμμάτων βγαίνουν όπως στην εφαρμογή, το φόντο είναι συνεχές.",
-   "Σημειώσεις: Tab στην αρχή γραμμής πάει όλη τη γραμμή δεξιά (εσοχή παραγράφου), και οι σειρές της μένουν στοιχισμένες."
+   "Σημειώσεις: γραμμές που ξεκινούν με tab μένουν στοιχισμένες σε κάθε πλάτος, και στο PDF/Word."
   ],
   "en": [
-   "Note download PDF/Word: letter sizes come out as in the app, the ground colour is continuous.",
-   "Notes: Tab at the start of a line moves the whole line right (paragraph indent), its rows stay aligned."
+   "Notes: lines that start with a tab stay aligned in any width, also in PDF/Word."
   ]
  }
 }
