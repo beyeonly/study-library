@@ -1,15 +1,15 @@
 {
- "version": "23.57",
+ "version": "23.58",
  "date": "2026-12-23",
- "file": "StudyLibrary_Setup_v23_57.exe",
- "size": 25751040,
- "sha256": "2de887af929f8b840440a6f21ea0345e1c842ccbd51881d97aaf705a6cf867a1",
+ "file": "StudyLibrary_Setup_v23_58.exe",
+ "size": 25762816,
+ "sha256": "a60ac061f6616db708a331f38559ab553beb37372014cc21cf0941f8eb38f39f",
  "notes": {
   "el": [
-   "«Τα αρχεία μου»: η «Δημιουργία γλωσσών» ρωτά ποιες γλώσσες θα έχει το αρχείο (π.χ. μόνο Ελληνικά και Αραβικά, μόνο μεταγραμματισμό)."
+   "Όλες οι μεταφράσεις της εφαρμογής με την ορολογία του jw.org: νέο λεξικό όρων (Ελληνικά, Αραβικά, Αγγλικά) και ονομάτων βιβλίων της Γραφής, από τα ίδια τα έντυπα."
   ],
   "en": [
-   "«My files»: «Create languages» asks which languages the file should have (e.g. only Greek and Arabic, only transliteration)."
+   "All translations of the app in jw.org terminology: a new dictionary of terms (Greek, Arabic, English) and Bible book names, taken from the publications themselves."
   ]
  }
 }
