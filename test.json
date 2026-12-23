@@ -1,15 +1,15 @@
 {
- "version": "23.56",
- "date": "2026-12-22",
- "file": "StudyLibrary_Setup_v23_56.exe",
- "size": 25748480,
- "sha256": "a8486dffe85e79cfaedfdacb0ae92d445deeb1d647346993b0bb43f25b23dbb4",
+ "version": "23.57",
+ "date": "2026-12-23",
+ "file": "StudyLibrary_Setup_v23_57.exe",
+ "size": 25751040,
+ "sha256": "2de887af929f8b840440a6f21ea0345e1c842ccbd51881d97aaf705a6cf867a1",
  "notes": {
   "el": [
-   "Σημειώσεις: γραμμές που ξεκινούν με tab μένουν στοιχισμένες σε κάθε πλάτος, και στο PDF/Word."
+   "«Τα αρχεία μου»: η «Δημιουργία γλωσσών» ρωτά ποιες γλώσσες θα έχει το αρχείο (π.χ. μόνο Ελληνικά και Αραβικά, μόνο μεταγραμματισμό)."
   ],
   "en": [
-   "Notes: lines that start with a tab stay aligned in any width, also in PDF/Word."
+   "«My files»: «Create languages» asks which languages the file should have (e.g. only Greek and Arabic, only transliteration)."
   ]
  }
 }
