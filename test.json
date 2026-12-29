@@ -1,21 +1,17 @@
 {
- "version": "23.59",
+ "version": "23.60",
  "date": "2026-12-29",
- "file": "StudyLibrary_Setup_v23_59.exe",
- "size": 25760768,
- "sha256": "ce3b6bf4d088519960b0b18ba7f6bf1dba354d631c2fddb5eec72f8e291dbae3",
+ "file": "StudyLibrary_Setup_v23_60.exe",
+ "size": 25763328,
+ "sha256": "0107d76d397c386247d60ca73c0cea7d30e6514da44d1fed286ef41761c80880",
  "notes": {
   "el": [
-   "Συναθροίσεις: η Σκοπιά της εβδομάδας βρίσκεται πάντα. Ένας γενικός αναγνώστης ημερομηνιών δέχεται εβδομάδες που αλλάζουν μήνα ή χρονιά, όλες τις γλώσσες και τυπογραφικά λάθη του εντύπου.",
-   "Νέα έντυπα στην αρχική σελίδα: μπαίνουν και τα νέα τεύχη της Σκοπιάς, του Ξύπνα! και του Φυλλαδίου Εργασίας.",
-   "Η ξενάγηση «Τι νέο υπάρχει» θυμάται στον δίσκο ποια βήματα έχεις δει.",
-   "Νέος, ξαναγραμμένος αναγνώστης εντύπων (ελεγμένος στα αρχεία σου, δίνει τις ίδιες απαντήσεις με τον παλιό)."
+   "Η εφαρμογή δεν σταματά πια μόνη της όταν ο υπολογιστής κοιμηθεί ή το παράθυρο μείνει κρυμμένο. Πριν, μετά από 20 λεπτά, εικόνες, αποσπάσματα και λήψεις έβγαζαν «Failed to fetch».",
+   "Αν το εσωτερικό πρόγραμμα δεν απαντά, εμφανίζεται καθαρή ειδοποίηση με το τι να κάνεις."
   ],
   "en": [
-   "Meetings: the Watchtower of the week is always found. A general date reader accepts weeks that cross a month or a year, every language and misprints of the publication.",
-   "New publications on the home page: the new issues of The Watchtower, Awake! and the Meeting Workbook are included.",
-   "The \"What's new\" tour remembers on disk which steps you have seen.",
-   "New, rewritten publication reader (checked on your files, it gives the same answers as the old one)."
+   "The app no longer stops by itself when the computer sleeps or the window stays hidden. Before, after 20 minutes, pictures, passages and downloads showed \"Failed to fetch\".",
+   "If the backend does not answer, a clear notice says what to do."
   ]
  }
 }
