@@ -1,18 +1,54 @@
 {
- "version": "23.57",
- "date": "2026-12-23",
- "file": "StudyLibrary_Setup_v23_57.exe",
- "size": 25751040,
- "sha256": "2de887af929f8b840440a6f21ea0345e1c842ccbd51881d97aaf705a6cf867a1",
+ "version": "23.59",
+ "date": "2026-12-29",
+ "file": "StudyLibrary_Setup_v23_59.exe",
+ "size": 25760768,
+ "sha256": "ce3b6bf4d088519960b0b18ba7f6bf1dba354d631c2fddb5eec72f8e291dbae3",
  "notes": {
   "el": [
-   "«Τα αρχεία μου»: η «Δημιουργία γλωσσών» ρωτά ποιες γλώσσες θα έχει το αρχείο (π.χ. μόνο Ελληνικά και Αραβικά, μόνο μεταγραμματισμό)."
+   "Συναθροίσεις: η Σκοπιά της εβδομάδας βρίσκεται πάντα. Ένας γενικός αναγνώστης ημερομηνιών δέχεται εβδομάδες που αλλάζουν μήνα ή χρονιά, όλες τις γλώσσες και τυπογραφικά λάθη του εντύπου.",
+   "Νέα έντυπα στην αρχική σελίδα: μπαίνουν και τα νέα τεύχη της Σκοπιάς, του Ξύπνα! και του Φυλλαδίου Εργασίας.",
+   "Η ξενάγηση «Τι νέο υπάρχει» θυμάται στον δίσκο ποια βήματα έχεις δει.",
+   "Νέος, ξαναγραμμένος αναγνώστης εντύπων (ελεγμένος στα αρχεία σου, δίνει τις ίδιες απαντήσεις με τον παλιό)."
   ],
   "en": [
-   "«My files»: «Create languages» asks which languages the file should have (e.g. only Greek and Arabic, only transliteration)."
+   "Meetings: the Watchtower of the week is always found. A general date reader accepts weeks that cross a month or a year, every language and misprints of the publication.",
+   "New publications on the home page: the new issues of The Watchtower, Awake! and the Meeting Workbook are included.",
+   "The \"What's new\" tour remembers on disk which steps you have seen.",
+   "New, rewritten publication reader (checked on your files, it gives the same answers as the old one)."
   ]
  },
  "history": [
+  {
+   "version": "23.59",
+   "date": "2026-12-29",
+   "notes": {
+    "el": [
+     "Συναθροίσεις: η Σκοπιά της εβδομάδας βρίσκεται πάντα. Ένας γενικός αναγνώστης ημερομηνιών δέχεται εβδομάδες που αλλάζουν μήνα ή χρονιά, όλες τις γλώσσες και τυπογραφικά λάθη του εντύπου.",
+     "Νέα έντυπα στην αρχική σελίδα: μπαίνουν και τα νέα τεύχη της Σκοπιάς, του Ξύπνα! και του Φυλλαδίου Εργασίας.",
+     "Η ξενάγηση «Τι νέο υπάρχει» θυμάται στον δίσκο ποια βήματα έχεις δει.",
+     "Νέος, ξαναγραμμένος αναγνώστης εντύπων (ελεγμένος στα αρχεία σου, δίνει τις ίδιες απαντήσεις με τον παλιό)."
+    ],
+    "en": [
+     "Meetings: the Watchtower of the week is always found. A general date reader accepts weeks that cross a month or a year, every language and misprints of the publication.",
+     "New publications on the home page: the new issues of The Watchtower, Awake! and the Meeting Workbook are included.",
+     "The \"What's new\" tour remembers on disk which steps you have seen.",
+     "New, rewritten publication reader (checked on your files, it gives the same answers as the old one)."
+    ]
+   }
+  },
+  {
+   "version": "23.58",
+   "date": "2026-12-23",
+   "notes": {
+    "el": [
+     "Όλες οι μεταφράσεις της εφαρμογής με την ορολογία του jw.org: νέο λεξικό όρων (Ελληνικά, Αραβικά, Αγγλικά) και ονομάτων βιβλίων της Γραφής, από τα ίδια τα έντυπα."
+    ],
+    "en": [
+     "All translations of the app in jw.org terminology: a new dictionary of terms (Greek, Arabic, English) and of the names of the books of the Bible, taken from the publications themselves."
+    ]
+   }
+  },
   {
    "version": "23.57",
    "date": "2026-12-23",
